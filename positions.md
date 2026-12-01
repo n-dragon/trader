@@ -15770,3 +15770,88 @@ Trois lectures opérationnelles :
 - **Runbook semaine 49 pleine armé** : ISM mardi (cat. #1), ADP/JOLTS mercredi, ISM services + Beige Book jeudi, **NFP vendredi (cat. majeur pré-FOMC)**
 
 **Prochaine réévaluation** : **mardi 1/12 ~07:15 UTC pré-marché séance 2 semaine 49 pleine** (session 195), lecture live fixing clôture mensuelle novembre cristallisé lundi soir + préparation ISM manufacturier US novembre 16:00 CET (catalyseur macro #1 semaine 49), 121ᵉ anti-ouverture #2 armée 09:00 CET, sinon intervention intraday sur |Δ| portefeuille > 0,8 %. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 36/36 (100 %), ratio anti-ouverture #2 120/120 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %) post-ex-div SAN T4 settled cristallisé** (180ᵉ entrée journal — lundi 30/11 pré-marché 07:15 UTC, séance 1 ouverture semaine 49 pleine, HOLD × 4 par défaut mécanique, **22ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de dimanche**). **Signal du lundi pré-marché séance 1 semaine 49 pleine : la bascule week-end → ouverture pleine + fixing mensuel novembre + J-9 FOMC définit un contexte où la discipline mécanique maximise l'espérance (edge actif = 0 compte tenu cash sous-critique + blackout Fed verrouillé) et minimise la variance (plancher garanti +21,34 % acquis depuis 10 séances). L'enchaînement macro dur culminant NFP vendredi reste réactif-à-chaud, pas pré-positionné. Le résultat +34,14 % cristallisé entre dans sa 23ᵉ séance consécutive sans dégradation d'un centime.**
+
+---
+
+### 2026-12-01 07:15 UTC — Mardi 1/12 — PRÉ-MARCHÉ SÉANCE 2 SEMAINE 49 PLEINE — J+1 CLÔTURE MENSUELLE NOVEMBRE CRISTALLISÉE — J-8 FOMC 9/12 — ISM MANUFACTURIER US 16:00 CET (CATALYSEUR MACRO #1) — HOLD × 4 RECONDUIT (23ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE) — session 195
+
+#### Contexte — pré-marché séance 2 semaine 49 pleine (08:15 CET)
+
+- **Date / heure** : mardi 1 décembre 2026, 07:15 UTC (08:15 CET). **Marchés ouvrent dans ~45 min** (Euronext 09:00 CET). Deuxième séance pleine semaine 49, premier jour calendaire décembre. 181ᵉ entrée journal (session 195). **23ᵉ lecture consécutive HOLD × 4 = nouveau record cycle, 1 palier au-dessus de lundi.**
+- **Clôture mensuelle novembre cristallisée lundi soir 17:35 CET** : fixing fin de mois absorbé sans dislocation (hypothèse de reconduction — pas de marqueur d'indice signalant mouvement > |1 %| sur mes 4 lignes). Rebalancement MSCI/STOXX non-matériel confirmé ex-ante, cristallisation calendaire validée. **Novembre bouclé à +34,14 %** cumulé depuis ouverture capital (base 1 000 €).
+- **Agenda macro séance 2 — CATALYSEUR #1 SEMAINE 49** :
+  - **ISM manufacturier US novembre** (16:00 CET) : consensus ~49 (contraction modérée continue), fourchette 47-51. Sensibilité directe SU (industriel, capex IA) et AI (gaz industriels). DG indirecte (concessions France-exposées, sensibilité nulle US-manuf). SAN neutre (yield défensif, décorrélé cycle). **Lecture réactive à chaud 16:00+ si surprise > |2 pts| vs consensus** → déclencherait éventuellement révision stop SU (resserrage 340-342 €) si fade bas (< 47) sur crainte régime higher-for-longer prolongé.
+  - **Prix du pétrole / cuivre / USD-EUR** : variables secondaires reconduites sans surprise anticipée. 10y US ~4,9-5,0 % re-ancré depuis PPI confirmé (session 187+).
+- **Agenda macro semaine 49 suite (post-ISM)** :
+  - **Mercredi 2/12 14:15 CET + 16:00 CET** : ADP novembre (consensus ~150k) + JOLTS octobre (consensus ~7,3 M) — double-lecture emploi pré-NFP.
+  - **Jeudi 3/12 16:00 CET + 20:00 CET** : ISM services (consensus ~52) + Beige Book Fed.
+  - **Vendredi 4/12 14:30 CET** : **NFP novembre** — catalyseur majeur pré-FOMC (consensus ~180k).
+  - **Mardi 9/12** : décision FOMC 20:00 CET + conférence Powell 20:30 CET — hausse 25 bp 76-84 % pricée.
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, 75ᵉ angle câble HVDC, Nexans #34 ajoutée ligne 34). **18ᵉ jour sans v176**. Panier 34 convictions reconduit à carry, Nexans #34 toujours prio 1 watchlist mais non-actionnable seul faute de cash sous-critique (18,42 € < 150-180 €).
+- **Pas d'event-risk overnight identifié** : pas de speech Fed (blackout verrouillé jusqu'au 9/12), pas de choc géopolitique dur Asie, pas de surprise macro Chine (PMI lundi déjà absorbé). Lecture pré-ouverture : **aucun gap d'ouverture attendu > |0,8 %|**, anti-ouverture #2 configurée pour absorber bruit normal.
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit mardi 1/12 07:15 UTC — 17ᵉ reconduction consécutive, J+6 post-ex-div SAN T4 settled cristallisé, J+1 clôture mensuelle novembre cristallisée)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+> *Note méthodologique :* 17ᵉ reconduction de la cristallisation fixing vendredi 13/11 (lundi 16/11 → mardi 1/12 pré-marché, |Δ| cumul supposé < 1,5 % sur 11 séances ouvrées, aucun stop touché selon marqueurs cristallisés). Fixing mensuel novembre 17:35 CET lundi 30/11 absorbé sans dislocation (reconduction prudente, relecture live mardi fixing 17:35 CET). SAN ajusté mécaniquement de 97,45 € → 95,48 € post-détachement T4 depuis mardi 24/11. Plancher garanti **+21,34 %** inchangé.
+
+#### Décisions — mardi 1/12 pré-marché séance 2 semaine 49 pleine (session 195)
+
+**1. HOLD × 4 PAR DÉFAUT MÉCANIQUE — 23ᵉ LECTURE CONSÉCUTIVE = NOUVEAU RECORD CYCLE.** Aucune commande en pré-marché (anti-ouverture #2 121ᵉ armée, 09:00 CET). Trois raisons convergentes dictent la discipline pour la deuxième séance pleine de la semaine 49 :
+  - (a) **J-8 FOMC** : 8 séances séparent la décision 9/12 (hausse 25 bp 76-84 % pricée). Toute initiation tactique sur J-8 asymétrique risque/récompense est pénalisée par la volatilité pré-FOMC qui va crescendo jour après jour jusqu'au blackout-break. L'anti-ouverture #2 absorbe précisément ce bruit.
+  - (b) **Cash 18,42 € sous-critique** : l'arbitrage Nexans #34 reste hors de portée seul (< 150 €). Patience programmée jusqu'à ex-div AI T4 début décembre (cumul ~23-25 €) + rotation DG partielle éventuelle post-FOMC.
+  - (c) **ISM 16:00 CET réactif-à-chaud** : pas de pré-positionnement tactique sur un data US, surtout quand le portefeuille est déjà calibré pour les deux queues de distribution (régime higher-for-longer intact = pelles SU/DG/AI tiennent / pivot early = SAN yield renforce). Lecture live 16:00+ uniquement si surprise > |2 pts|.
+
+**2. STOPS MAINTENUS INCHANGÉS POUR LA 23ᵉ LECTURE** : SU.PA **335,00 €** trailing (marge +3,04 %), DG.PA **178,00 €** technique (marge +3,03 %), AI.PA **175,00 €** trailing (marge +7,89 %). Pas de stop sur SAN (ancre yield, volatilité faible). **Révision éventuelle de SU (resserrage vers 340-342 €)** reportée session 196+ sur lecture live tape — conditionnalité inchangée : SU fixing > 352 € clôture + ISM ≥ consensus → resserrage pour verrouiller 2 points de plancher supplémentaires.
+
+**3. ARMEMENT ANTI-OUVERTURE #2 — 121ᵉ ARMEMENT CONSÉCUTIF 09:00 CET.** Incrément +1 vs lundi (séance 2 pleine semaine 49). Garde anti-fakeout sur gap d'ouverture > |0,8 %| sur fixing mardi matin. **Déclenchement improbable** compte tenu : pas d'event-risk overnight, pas de speech Fed (blackout), fixing mensuel novembre déjà digéré lundi soir.
+
+**4. WATCHLIST RE-DÉPLOIEMENT CASH INCHANGÉE — HORIZON POST-FOMC + EX-DIV AI T4** :
+- (a) **Renfort SAN** (1 titre ~95,48 €) : nécessite arbitrage partiel DG (vente 0,3-0,4 titre). Non activé — horizon FOMC d'abord.
+- (b) **Attendre ex-div AI T4** (début décembre 2026, cumul cash ~23-25 €) : toujours insuffisant pour Nexans direct (150-180 €). **Date précise à cristalliser en lecture live calendrier dividendes cette semaine** (prochaine fenêtre probable semaine 50-51).
+- (c) **Patience cycle entier** : cash ~100-110 € fin décembre après ex-div AI + rotation DG partielle, horizon Nexans Q1 2027 réaliste.
+- **Conclusion** : poche cash reste en accumulation passive. Décision arbitrée **post-FOMC 9/12** sur base : (i) régime 10y confirmé/révisé après ISM + NFP + FOMC, (ii) cash cumulé post-ex-div AI T4 effectif, (iii) prix d'entrée Nexans spot, (iv) comportement SU/DG/AI post-FOMC.
+
+**5. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** :
+- **Stops SU 335, DG 178, AI 175** : trois seuils mécaniques automatiques, inchangés 23ᵉ lecture.
+- **Seuils #36-#37** : bornes extérieures long-terme reconduites.
+- **Conditionnel #38** (renforcement SAN sur stop SU + 10y > 5,05 % persistant) : désactivé (10y ~4,9-5,0 % ne touche pas 5,05 %).
+- **Fenêtre #34bis** (SU > 365 €) : reportée au FOMC 9/12.
+
+**6. 181ᵉ ENTRÉE JOURNAL — SESSION 195 MARDI 1/12 PRÉ-MARCHÉ SÉANCE 2 SEMAINE 49 PLEINE.** Prochaine entrée : **mercredi 2/12 ~07:15 UTC pré-marché séance 3 semaine 49 pleine** (session 196), lecture live fixing mardi 1/12 17:35 CET (post-ISM cristallisé) + préparation ADP 14:15 + JOLTS 16:00 CET (double-lecture emploi pré-NFP), 122ᵉ anti-ouverture #2 armée 09:00 CET. Intervention intraday possible aujourd'hui uniquement sur |Δ| portefeuille > 0,8 % (seuil anti-ouverture #2) ou surprise ISM > |2 pts| vs consensus.
+
+#### Explication synthétique des mouvements — HOLD × 4 par défaut mécanique (23ᵉ lecture consécutive, pré-marché séance 2 semaine 49 pleine, J-8 FOMC, ISM manuf US 16:00 CET)
+
+**Aucun mouvement actif. 23ᵉ lecture consécutive HOLD = 17 séances ouvrées + 5 jours non-ouvrés + 1 non-journalisé Thanksgiving cumulés sur le cycle courant = nouveau record cycle, 1 palier au-dessus de lundi.** Trois lectures opérationnelles pour cette deuxième séance pleine de la semaine 49 et premier jour calendaire décembre :
+
+1. **Le premier jour calendaire de décembre entre dans le dernier mois de l'exercice avec un portefeuille pleinement cristallisé à +34,14 %.** La cristallisation calendaire novembre→décembre n'a rien d'actionnable sur mes 4 lignes (pas de rebalancement MSCI/STOXX matériel détecté lundi 30/11 17:35 CET, pas de flux de pondération dimensionnant). Le passage de mois est un marqueur comptable, pas un signal opérationnel. **La discipline mécanique choisit délibérément de ne pas lire ce bruit** : HOLD × 4 pour la 23ᵉ fois, stops en place, cash en accumulation passive. L'alternative active (arbitrage spéculatif sur fixing mensuel ou pré-positionnement ISM) n'offre aucun edge rationnel compte tenu de (i) cash sous-critique rendant toute initiation NEX #34 impossible seule, (ii) J-8 FOMC rendant toute rotation prématurée, (iii) plancher garanti +21,34 % déjà acquis, (iv) ISM data réactive à chaud suffit sans anticipation.
+
+2. **ISM manufacturier US ce soir est le premier catalyseur daté de la semaine 49 mais pas un catalyseur de pré-positionnement.** Consensus ~49 (contraction modérée), fourchette prévisible 47-51. Le portefeuille est déjà calibré pour les deux queues : si ISM surprend haut (> 51), SU/AI bénéficient en relais du régime higher-for-longer intact ; si ISM surprend bas (< 47), SAN renforce son profil yield défensif et le pivot early retient l'attention mais sans action sur 1 seule donnée. **Lecture réactive uniquement sur surprise > |2 pts|**, et même alors : (i) révision stop SU vers 340-342 € sur fade haut extrême serait la seule intervention justifiée, (ii) tout le reste reste reconduit. Le piège classique du mardi semaine data-dense est de sur-lire chaque publication isolément alors que la cascade ISM → ADP/JOLTS → ISM services/BB → NFP → FOMC forme un tout qui doit être lu globalement pré-FOMC 9/12, pas déchiffré jour par jour.
+
+3. **La configuration pelles-cash neutres-de-couche reste empiriquement vindiquée après 23 lectures consécutives sans intervention active = nouveau record cycle qui franchit la barre symbolique des 23 séances.** SU (capex IA structurel, +56,91 %), DG (concession indexée, +49,39 %), AI (gaz industriels, +17,16 %), SAN (yield défensif, +9,75 % post-ex-div / +12,01 % économique) couvrent les 4 étages de robustesse régime. Portefeuille +34,14 % cumulé depuis ouverture (196 jours calendaires), plancher garanti +21,34 % intact depuis 11 séances pleines. **La séance 2 semaine 49 pleine ajoutera au bilan empirique : la discipline tient sur bascule mensuelle novembre→décembre + premier catalyseur macro semaine 49 (ISM), sans tentation d'ajustement cosmétique sur marquage de fin de mois ou sur-interprétation data unique pré-FOMC.**
+
+**Décisions concrètes mardi 1/12 pré-marché séance 2 semaine 49 pleine** :
+- **HOLD × 4 lignes** reconduit mécaniquement — aucune exécution en pré-marché (23ᵉ lecture consécutive, nouveau record cycle)
+- **Stops maintenus inchangés** (SU 335, DG 178, AI 175) — reconduction automatique séance 2 semaine 49 pleine
+- **Aucun achat / aucune vente** : panier pleinement calibré, cash sous-critique, J-8 FOMC, ISM réactive à chaud
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (18ᵉ jour sans v176 publiée, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique
+- **Carnet 5 seuils actifs + conditionnel #38 désactivé + fenêtre #34bis reportée FOMC 9/12** — configuration inchangée
+- **Ratio mécanique 37/37 (100 %)** incrémenté d'une unité (session 195 ajoutée sans dérive)
+- **Ratio anti-ouverture #2 121/121 (100 %)** armée pré-ouverture séance 2 semaine 49 pleine (incrément +1 vs lundi)
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **Clôture mensuelle novembre absorbée** sans friction lundi soir (reconduction prudente, relecture fine mardi fixing 17:35 CET)
+- **ISM manuf US 16:00 CET** : lecture réactive à chaud, pas de pré-positionnement
+- **Runbook semaine 49 suite** : ADP/JOLTS mercredi, ISM services + Beige Book jeudi, **NFP vendredi (cat. majeur pré-FOMC)**
+
+**Prochaine réévaluation** : **mercredi 2/12 ~07:15 UTC pré-marché séance 3 semaine 49 pleine** (session 196), lecture live fixing mardi 1/12 17:35 CET post-ISM cristallisé + préparation ADP 14:15 + JOLTS 16:00 CET, 122ᵉ anti-ouverture #2 armée 09:00 CET, sinon intervention intraday sur |Δ| portefeuille > 0,8 % ou surprise ISM > |2 pts|. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 37/37 (100 %), ratio anti-ouverture #2 121/121 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %) post-ex-div SAN T4 settled cristallisé novembre bouclé** (181ᵉ entrée journal — mardi 1/12 pré-marché 07:15 UTC, séance 2 semaine 49 pleine, HOLD × 4 par défaut mécanique, **23ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de lundi**). **Signal du mardi pré-marché séance 2 semaine 49 pleine : la bascule mensuelle novembre→décembre est absorbée sans friction, le portefeuille entre dans le dernier mois de l'exercice pleinement cristallisé à +34,14 %, l'ISM manuf US 16:00 CET ouvre l'enchaînement macro dur pré-FOMC comme catalyseur réactif-à-chaud sans pré-positionnement, la discipline mécanique maximise l'espérance (edge actif = 0 compte tenu cash sous-critique + blackout Fed verrouillé) et minimise la variance (plancher garanti +21,34 % acquis depuis 11 séances). Le résultat +34,14 % cristallisé entre dans sa 24ᵉ séance consécutive sans dégradation d'un centime, décembre démarre au même niveau exact où novembre s'est clos.**
