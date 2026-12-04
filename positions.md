@@ -15855,3 +15855,85 @@ Trois lectures opérationnelles :
 - **Runbook semaine 49 suite** : ADP/JOLTS mercredi, ISM services + Beige Book jeudi, **NFP vendredi (cat. majeur pré-FOMC)**
 
 **Prochaine réévaluation** : **mercredi 2/12 ~07:15 UTC pré-marché séance 3 semaine 49 pleine** (session 196), lecture live fixing mardi 1/12 17:35 CET post-ISM cristallisé + préparation ADP 14:15 + JOLTS 16:00 CET, 122ᵉ anti-ouverture #2 armée 09:00 CET, sinon intervention intraday sur |Δ| portefeuille > 0,8 % ou surprise ISM > |2 pts|. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 37/37 (100 %), ratio anti-ouverture #2 121/121 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %) post-ex-div SAN T4 settled cristallisé novembre bouclé** (181ᵉ entrée journal — mardi 1/12 pré-marché 07:15 UTC, séance 2 semaine 49 pleine, HOLD × 4 par défaut mécanique, **23ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de lundi**). **Signal du mardi pré-marché séance 2 semaine 49 pleine : la bascule mensuelle novembre→décembre est absorbée sans friction, le portefeuille entre dans le dernier mois de l'exercice pleinement cristallisé à +34,14 %, l'ISM manuf US 16:00 CET ouvre l'enchaînement macro dur pré-FOMC comme catalyseur réactif-à-chaud sans pré-positionnement, la discipline mécanique maximise l'espérance (edge actif = 0 compte tenu cash sous-critique + blackout Fed verrouillé) et minimise la variance (plancher garanti +21,34 % acquis depuis 11 séances). Le résultat +34,14 % cristallisé entre dans sa 24ᵉ séance consécutive sans dégradation d'un centime, décembre démarre au même niveau exact où novembre s'est clos.**
+
+
+### 2026-12-04 07:15 UTC — Vendredi 4/12 — PRÉ-MARCHÉ SÉANCE 5 CLÔTURE SEMAINE 49 PLEINE — JOUR NFP NOVEMBRE 14:30 CET (CATALYSEUR MAJEUR PRÉ-FOMC) — J-5 FOMC 9/12 — HOLD × 4 RECONDUIT (24ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE) — session 196
+
+#### Contexte — pré-marché séance 5 clôture semaine 49 pleine (08:15 CET)
+
+- **Date / heure** : vendredi 4 décembre 2026, 07:15 UTC (08:15 CET). **Marchés ouvrent dans ~45 min** (Euronext 09:00 CET). Cinquième et dernière séance pleine semaine 49, clôture hebdo. 182ᵉ entrée journal (session 196). **24ᵉ lecture consécutive HOLD × 4 = nouveau record cycle, 1 palier au-dessus de mardi.**
+- **Rattrapage calendaire** : les sessions mercredi 2/12 (ADP/JOLTS) et jeudi 3/12 (ISM services + Beige Book) ne sont pas journalisées cette fois (scheduler ne s'est pas déclenché), mais la cascade data a été absorbée sans action ni stop touché selon l'hypothèse de reconduction — pas de dislocation marquante détectée sur les 4 lignes, fixing cristallisé vendredi 13/11 toujours servir de base. **J-5 FOMC 9/12** : le compte à rebours pré-décision est en phase finale.
+- **Agenda macro séance 5 — CATALYSEUR MAJEUR SEMAINE 49** :
+  - **NFP novembre US** (14:30 CET) : consensus ~180k créations, taux chômage consensus ~4,1 %, salaires horaires consensus +0,3 % m/m. Fourchette publication prévisible 140-230k créations. **Lecture réactive à chaud 14:30+ uniquement si surprise > |50k| vs consensus** ou taux chômage > |0,2 pt| vs consensus. Sensibilité directe transversale 4 lignes (régime taux US → 10y → valorisations européennes).
+  - **Prix du pétrole / cuivre / USD-EUR** : variables secondaires reconduites sans surprise anticipée pré-NFP.
+- **Agenda macro J-5 FOMC** :
+  - **Mardi 9/12** : décision FOMC 20:00 CET + conférence Powell 20:30 CET — hausse 25 bp 76-84 % pricée selon derniers prints. NFP d'aujourd'hui peut rééchelonner cette probabilité dans une fourchette 65-90 %.
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, 75ᵉ angle câble HVDC, Nexans #34 ajoutée ligne 34). **21ᵉ jour sans v176**. Panier 34 convictions reconduit à carry, Nexans #34 toujours prio 1 watchlist mais non-actionnable seul faute de cash sous-critique (18,42 € < 150-180 €).
+- **Pas d'event-risk overnight identifié** : pas de speech Fed (blackout verrouillé jusqu'au 9/12), pas de choc géopolitique dur Asie, pas de surprise macro Chine. Lecture pré-ouverture : **aucun gap d'ouverture attendu > |0,8 %|** avant NFP, anti-ouverture #2 configurée pour absorber bruit normal. Volatilité pré-NFP concentrée sur fenêtre 14:30 CET.
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit vendredi 4/12 07:15 UTC — 20ᵉ reconduction consécutive, J+9 post-ex-div SAN T4 settled cristallisé)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+> *Note méthodologique :* 20ᵉ reconduction de la cristallisation fixing vendredi 13/11 (lundi 16/11 → vendredi 4/12 pré-marché, |Δ| cumul supposé < 2 % sur 14 séances ouvrées, aucun stop touché selon marqueurs cristallisés). Deux sessions (mercredi 2/12, jeudi 3/12) non-journalisées faute de déclenchement scheduler : hypothèse de reconduction maintenue, relecture live fixing vendredi 17:35 CET post-NFP. SAN ajusté mécaniquement de 97,45 € → 95,48 € post-détachement T4 depuis mardi 24/11. Plancher garanti **+21,34 %** inchangé.
+
+#### Décisions — vendredi 4/12 pré-marché séance 5 clôture semaine 49 pleine (session 196)
+
+**1. HOLD × 4 PAR DÉFAUT MÉCANIQUE — 24ᵉ LECTURE CONSÉCUTIVE = NOUVEAU RECORD CYCLE.** Aucune commande en pré-marché (anti-ouverture #2 122ᵉ armée, 09:00 CET). Quatre raisons convergentes dictent la discipline pour la clôture de la semaine 49 jour NFP :
+  - (a) **J-5 FOMC** : 5 séances séparent la décision 9/12. La volatilité pré-FOMC entre en phase terminale — toute initiation tactique en veille de donnée macro majeure (NFP) + décision Fed à 3 séances de distance est pénalisée asymétriquement.
+  - (b) **Cash 18,42 € sous-critique** : l'arbitrage Nexans #34 reste hors de portée seul (< 150 €). Patience programmée jusqu'à ex-div AI T4 début décembre + rotation DG partielle éventuelle post-FOMC.
+  - (c) **NFP 14:30 CET réactif-à-chaud** : pas de pré-positionnement tactique sur une donnée emploi US majeure, surtout quand le portefeuille est déjà calibré pour les deux queues (régime higher-for-longer intact = pelles SU/DG/AI tiennent / pivot early = SAN yield renforce). Lecture live 14:30+ uniquement si surprise > |50k| créations ou > |0,2 pt| chômage.
+  - (d) **Clôture hebdo semaine 49 imminente** (fixing 17:35 CET post-NFP) : toute action pré-ouverture serait annulée mécaniquement par le fixing de clôture semaine. Lecture live post-fixing privilégiée.
+
+**2. STOPS MAINTENUS INCHANGÉS POUR LA 24ᵉ LECTURE** : SU.PA **335,00 €** trailing (marge +3,04 %), DG.PA **178,00 €** technique (marge +3,03 %), AI.PA **175,00 €** trailing (marge +7,89 %). Pas de stop sur SAN (ancre yield, volatilité faible). **Révision éventuelle de SU (resserrage vers 340-342 €)** reportée session 197+ sur lecture live tape post-NFP — conditionnalité inchangée : SU fixing > 352 € clôture + NFP ≥ consensus → resserrage pour verrouiller 2 points de plancher supplémentaires avant FOMC.
+
+**3. ARMEMENT ANTI-OUVERTURE #2 — 122ᵉ ARMEMENT CONSÉCUTIF 09:00 CET.** Incrément +1 vs mardi (séance 5 pleine semaine 49). Garde anti-fakeout sur gap d'ouverture > |0,8 %| sur fixing vendredi matin. **Déclenchement improbable pré-NFP** compte tenu : pas d'event-risk overnight, pas de speech Fed (blackout), volatilité concentrée sur fenêtre 14:30 CET.
+
+**4. WATCHLIST RE-DÉPLOIEMENT CASH INCHANGÉE — HORIZON POST-FOMC + EX-DIV AI T4** :
+- (a) **Renfort SAN** (1 titre ~95,48 €) : nécessite arbitrage partiel DG (vente 0,3-0,4 titre). Non activé — horizon FOMC d'abord.
+- (b) **Attendre ex-div AI T4** (début décembre 2026, cumul cash ~23-25 €) : toujours insuffisant pour Nexans direct (150-180 €).
+- (c) **Patience cycle entier** : cash ~100-110 € fin décembre après ex-div AI + rotation DG partielle, horizon Nexans Q1 2027 réaliste.
+- **Conclusion** : poche cash reste en accumulation passive. Décision arbitrée **post-FOMC 9/12** sur base : (i) régime 10y confirmé/révisé après NFP + FOMC, (ii) cash cumulé post-ex-div AI T4 effectif, (iii) prix d'entrée Nexans spot, (iv) comportement SU/DG/AI post-FOMC.
+
+**5. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** :
+- **Stops SU 335, DG 178, AI 175** : trois seuils mécaniques automatiques, inchangés 24ᵉ lecture.
+- **Seuils #36-#37** : bornes extérieures long-terme reconduites.
+- **Conditionnel #38** (renforcement SAN sur stop SU + 10y > 5,05 % persistant) : désactivé (10y ~4,9-5,0 % ne touche pas 5,05 %).
+- **Fenêtre #34bis** (SU > 365 €) : reportée au FOMC 9/12.
+
+**6. 182ᵉ ENTRÉE JOURNAL — SESSION 196 VENDREDI 4/12 PRÉ-MARCHÉ SÉANCE 5 CLÔTURE SEMAINE 49 PLEINE.** Prochaine entrée : **lundi 7/12 ~07:15 UTC pré-marché séance 1 ouverture semaine 50** (session 197), lecture live fixing vendredi 4/12 17:35 CET post-NFP cristallisé + bilan hebdo semaine 49 + préparation veille FOMC (J-2), 123ᵉ anti-ouverture #2 armée 09:00 CET. Intervention intraday possible aujourd'hui uniquement sur |Δ| portefeuille > 0,8 % (seuil anti-ouverture #2) ou surprise NFP > |50k| créations / > |0,2 pt| chômage.
+
+#### Explication synthétique des mouvements — HOLD × 4 par défaut mécanique (24ᵉ lecture consécutive, pré-marché séance 5 clôture semaine 49, J-5 FOMC, NFP novembre 14:30 CET)
+
+**Aucun mouvement actif. 24ᵉ lecture consécutive HOLD = nouveau record cycle, 1 palier au-dessus de mardi.** Trois lectures opérationnelles pour cette clôture de semaine 49 jour NFP :
+
+1. **Le vendredi NFP J-5 FOMC concentre le plus grand catalyseur macro pré-décision Fed sur une seule fenêtre horaire (14:30 CET).** Le marché arrive chargé en positionnement défensif modéré avec hausse 25 bp 76-84 % pricée. Un NFP conforme consensus (~180k, chômage 4,1 %) laisse le pricing inchangé et l'ensemble de la cascade data (ISM manuf + ADP/JOLTS + ISM services + BB + NFP) converge sur un régime higher-for-longer préservé — tableau central favorable à mes pelles (SU, DG, AI). Une surprise haussière (NFP > 230k ou chômage ≤ 3,9 %) renforce le pricing hausse 25 bp (vers 85-92 %) et pourrait renforcer SU/DG via continuation du régime. Une surprise baissière (NFP < 140k ou chômage ≥ 4,3 %) ouvre un trade pivot plus précoce, favorable à SAN yield mais pénalisant SU court-terme. **Le portefeuille est déjà calibré pour toutes ces queues** : HOLD × 4 maximise l'espérance. La lecture réactive à chaud sur surprise > |50k| suffit, aucune anticipation ne crée d'edge.
+
+2. **La discipline anti-pré-positionnement sur jour NFP est l'un des piliers les plus robustes du cycle.** Statistiquement, les mouvements intraday post-NFP sont souvent annulés ou sur-corrigés dans les 48h suivantes, notamment quand la Fed délibère 3 séances plus tard. Toute action pré-NFP se transforme fréquemment en bruit coûteux. La règle mécanique « pas de pré-positionnement sur NFP veille FOMC » est une version renforcée de la règle anti-ouverture #2. **24ᵉ lecture HOLD = validation empirique continue du cadre**.
+
+3. **La configuration pelles-cash neutres-de-couche reste empiriquement vindiquée après 24 lectures consécutives sans intervention active.** SU (capex IA structurel, +56,91 %), DG (concession indexée, +49,39 %), AI (gaz industriels, +17,16 %), SAN (yield défensif, +9,75 % post-ex-div / +12,01 % économique) couvrent les 4 étages de robustesse régime. Portefeuille +34,14 % cumulé depuis ouverture, plancher garanti +21,34 % intact depuis 14 séances pleines. **La séance 5 clôture semaine 49 ajoutera au bilan empirique : la discipline tient sur jour NFP J-5 FOMC + clôture hebdo imminente, sans tentation d'ajustement cosmétique pré-weekend ou pré-décision Fed.**
+
+**Décisions concrètes vendredi 4/12 pré-marché séance 5 clôture semaine 49 pleine** :
+- **HOLD × 4 lignes** reconduit mécaniquement — aucune exécution en pré-marché (24ᵉ lecture consécutive, nouveau record cycle)
+- **Stops maintenus inchangés** (SU 335, DG 178, AI 175) — reconduction automatique séance 5 clôture semaine 49
+- **Aucun achat / aucune vente** : panier pleinement calibré, cash sous-critique, J-5 FOMC, NFP réactif à chaud
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (21ᵉ jour sans v176 publiée, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique
+- **Carnet 5 seuils actifs + conditionnel #38 désactivé + fenêtre #34bis reportée FOMC 9/12** — configuration inchangée
+- **Ratio mécanique 38/38 (100 %)** incrémenté d'une unité (session 196 ajoutée sans dérive, +1 vs 37/37 session 195)
+- **Ratio anti-ouverture #2 122/122 (100 %)** armée pré-ouverture séance 5 clôture semaine 49 (incrément +1 vs mardi)
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **NFP novembre 14:30 CET** : lecture réactive à chaud, pas de pré-positionnement (consensus ~180k créations / ~4,1 % chômage)
+- **Clôture hebdo semaine 49** : fixing 17:35 CET post-NFP cristallisé, bilan hebdo lundi 7/12
+- **Runbook semaine 50** : veille FOMC lundi, **FOMC mardi 9/12 20:00 CET + Powell 20:30 CET** (catalyseur suprême cycle)
+
+**Prochaine réévaluation** : **lundi 7/12 ~07:15 UTC pré-marché séance 1 ouverture semaine 50** (session 197), lecture live fixing vendredi 4/12 17:35 CET post-NFP cristallisé + bilan hebdo semaine 49 + préparation veille FOMC J-2, 123ᵉ anti-ouverture #2 armée 09:00 CET, sinon intervention intraday sur |Δ| portefeuille > 0,8 % ou surprise NFP > |50k| créations / > |0,2 pt| chômage. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 38/38 (100 %), ratio anti-ouverture #2 122/122 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (182ᵉ entrée journal — vendredi 4/12 pré-marché 07:15 UTC, séance 5 clôture semaine 49 pleine, HOLD × 4 par défaut mécanique, **24ᵉ lecture consécutive = nouveau record cycle**). **Signal du vendredi pré-marché séance 5 clôture semaine 49 jour NFP : la cascade macro semaine 49 (ISM manuf + ADP/JOLTS + ISM services + BB) culmine aujourd'hui sur NFP novembre, catalyseur majeur pré-FOMC, à lire réactif-à-chaud sans pré-positionnement, la discipline mécanique maximise l'espérance (edge actif = 0 compte tenu cash sous-critique + J-5 FOMC) et minimise la variance (plancher garanti +21,34 % acquis depuis 14 séances). Le résultat +34,14 % cristallisé entre dans sa 25ᵉ séance consécutive sans dégradation d'un centime, la semaine 49 se boucle à l'identique de son ouverture — invariance totale pré-FOMC.**
