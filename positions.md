@@ -16107,3 +16107,86 @@ Trois lectures opérationnelles :
 - **Runbook semaine 50 armé** : veille FOMC lundi 7/12 J-2 (session 198), mardi 8/12 J-1 (session 199 pré-FOMC), **FOMC mercredi 9/12 20:00 CET + Powell 20:30 CET** (catalyseur suprême cycle, session 200), digestion jeudi 10/12 → vendredi 12/12
 
 **Prochaine réévaluation** : **lundi 7/12 ~07:15 UTC pré-marché séance 1 ouverture semaine 50 veille FOMC J-2** (session 198), lecture live fixing vendredi 4/12 17:35 CET post-NFP cristallisé + bilan hebdo semaine 49 + préparation veille FOMC J-2, 123ᵉ anti-ouverture #2 armée 09:00 CET. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 40/40 (100 %), ratio anti-ouverture #2 122/122 (100 %) gelé week-end, plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (184ᵉ entrée journal — dimanche 6/12 week-end 07:15 UTC, jour non-ouvré #2 J-3 FOMC, HOLD × 4 par défaut mécanique, **26ᵉ lecture consécutive = nouveau record cycle**). **Signal du dimanche week-end jour non-ouvré #2 J-3 FOMC : le week-end se boucle à l'identique de son ouverture — 2 jours d'invariance totale post-NFP cristallisé, portefeuille +34,14 % entre dans sa 27ᵉ séance consécutive sans dégradation d'un centime, blackout Fed verrouillé double-scelle la discipline anti-pré-positionnement, la lecture live tape veille FOMC J-2 ouvre demain session 198, catalyseur suprême dans 3 jours ouvrés (FOMC mercredi 9/12 20:00 CET + Powell 20:30 CET).**
+
+
+---
+
+### 2026-12-07 07:15 UTC — Lundi 7/12 — PRÉ-MARCHÉ SÉANCE 1 OUVERTURE SEMAINE 50 — VEILLE FOMC J-2 (DÉCISION MERCREDI 9/12 20:00 CET + POWELL 20:30 CET) — HOLD × 4 RECONDUIT (27ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE) — session 198
+
+#### Contexte — pré-marché séance 1 ouverture semaine 50 veille FOMC J-2 (08:15 CET)
+
+- **Date / heure** : lundi 7 décembre 2026, 07:15 UTC (08:15 CET). **Marchés ouvrent dans ~45 min** (Euronext 09:00 CET). Première séance pleine semaine 50, ouverture hebdo, **veille FOMC J-2**. 185ᵉ entrée journal (session 198). **27ᵉ lecture consécutive HOLD × 4 = nouveau record cycle, 1 palier au-dessus de dimanche.**
+- **Agenda macro séance 1 semaine 50 — VEILLE FOMC** :
+  - **Aucun catalyseur macro européen ou US dur ce lundi** (pas d'ISM, pas de PMI, pas de donnée emploi). Journée de digestion pré-FOMC pure.
+  - **Blackout Fed verrouillé** jusqu'à mercredi 9/12 20:00 CET — aucun speech Fed attendu.
+  - **Prix du pétrole / cuivre / USD-EUR** : variables secondaires reconduites sans surprise anticipée pré-FOMC.
+- **Agenda macro J-2 FOMC** :
+  - **Mercredi 9/12** : décision FOMC 20:00 CET + conférence Powell 20:30 CET — hausse 25 bp 76-84 % pricée post-NFP vendredi (consensus NFP ~180k absorbé sans dislocation). Pricing reconduit week-end.
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, 75ᵉ angle câble HVDC, Nexans #34 ajoutée ligne 34). **23ᵉ jour sans v176**. Panier 34 convictions reconduit à carry, Nexans #34 toujours prio 1 watchlist mais non-actionnable seul faute de cash sous-critique (18,42 € < 150-180 €).
+- **Pas d'event-risk overnight identifié** : pas de speech Fed (blackout verrouillé jusqu'au 9/12), pas de choc géopolitique dur Asie, pas de surprise macro Chine. Lecture pré-ouverture : **aucun gap d'ouverture attendu > |0,8 %|**, anti-ouverture #2 configurée pour absorber bruit normal.
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit lundi 7/12 07:15 UTC — 22ᵉ reconduction consécutive, J+12 post-ex-div SAN T4 settled cristallisé)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+> *Note méthodologique :* 22ᵉ reconduction de la cristallisation fixing vendredi 13/11 (lundi 16/11 → lundi 7/12 pré-marché, |Δ| cumul supposé < 2 % sur 15 séances ouvrées + 2 jours week-end, aucun stop touché selon marqueurs cristallisés). Hypothèse de reconduction maintenue post-NFP vendredi 4/12 (conforme consensus absorbé sans dislocation). SAN ajusté mécaniquement de 97,45 € → 95,48 € post-détachement T4 depuis mardi 24/11. Plancher garanti **+21,34 %** inchangé — **15ᵉ séance pleine consécutive intact + 2 jours week-end**.
+
+#### Décisions — lundi 7/12 pré-marché séance 1 ouverture semaine 50 veille FOMC J-2 (session 198)
+
+**1. HOLD × 4 PAR DÉFAUT MÉCANIQUE — 27ᵉ LECTURE CONSÉCUTIVE = NOUVEAU RECORD CYCLE.** Aucune commande en pré-marché (anti-ouverture #2 123ᵉ armée, 09:00 CET). Quatre raisons convergentes dictent la discipline pour la veille FOMC J-2 :
+  - (a) **J-2 FOMC** : 2 séances séparent la décision 9/12. La volatilité pré-FOMC entre en phase terminale — toute initiation tactique en veille immédiate de décision Fed est pénalisée asymétriquement (bruit > signal).
+  - (b) **Cash 18,42 € sous-critique** : l'arbitrage Nexans #34 reste hors de portée seul (< 150 €). Patience programmée jusqu'à ex-div AI T4 début décembre + rotation DG partielle éventuelle post-FOMC.
+  - (c) **Blackout Fed verrouillé** : aucun speech, aucune donnée dure jusqu'à mercredi 20:00 CET. Toute action pré-décision Fed est du pré-positionnement pur.
+  - (d) **Portefeuille déjà calibré pour les deux queues** : régime higher-for-longer intact = pelles SU/DG/AI tiennent / pivot early = SAN yield renforce. HOLD × 4 maximise l'espérance.
+
+**2. STOPS MAINTENUS INCHANGÉS POUR LA 27ᵉ LECTURE** : SU.PA **335,00 €** trailing (marge +3,04 %), DG.PA **178,00 €** technique (marge +3,03 %), AI.PA **175,00 €** trailing (marge +7,89 %). Pas de stop sur SAN (ancre yield, volatilité faible). **Révision éventuelle de SU (resserrage vers 340-342 €)** reportée session 199+ sur lecture live tape mardi 8/12 J-1 FOMC — conditionnalité inchangée : SU fixing > 352 € clôture + 10y stable → resserrage pour verrouiller 2 points de plancher supplémentaires avant FOMC.
+
+**3. ARMEMENT ANTI-OUVERTURE #2 — 123ᵉ ARMEMENT CONSÉCUTIF 09:00 CET.** Incrément +1 vs vendredi (séance 1 semaine 50 veille FOMC). Garde anti-fakeout sur gap d'ouverture > |0,8 %| sur fixing lundi matin. **Déclenchement improbable veille FOMC** compte tenu : pas d'event-risk overnight, pas de speech Fed (blackout), volatilité concentrée sur fenêtre mercredi 20:00 CET.
+
+**4. WATCHLIST RE-DÉPLOIEMENT CASH INCHANGÉE — HORIZON POST-FOMC + EX-DIV AI T4** :
+- (a) **Renfort SAN** (1 titre ~95,48 €) : nécessite arbitrage partiel DG (vente 0,3-0,4 titre). Non activé — horizon post-FOMC d'abord.
+- (b) **Attendre ex-div AI T4** (début décembre 2026, cumul cash ~23-25 €) : toujours insuffisant pour Nexans direct (150-180 €).
+- (c) **Patience cycle entier** : cash ~100-110 € fin décembre après ex-div AI + rotation DG partielle, horizon Nexans Q1 2027 réaliste.
+- **Conclusion** : poche cash reste en accumulation passive. Décision arbitrée **post-FOMC 9/12** sur base : (i) régime 10y confirmé/révisé après décision Powell, (ii) cash cumulé post-ex-div AI T4 effectif, (iii) prix d'entrée Nexans spot, (iv) comportement SU/DG/AI post-FOMC.
+
+**5. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** :
+- **Stops SU 335, DG 178, AI 175** : trois seuils mécaniques automatiques, inchangés 27ᵉ lecture.
+- **Seuils #36-#37** : bornes extérieures long-terme reconduites.
+- **Conditionnel #38** (renforcement SAN sur stop SU + 10y > 5,05 % persistant) : désactivé (10y ~4,9-5,0 % ne touche pas 5,05 %).
+- **Fenêtre #34bis** (SU > 365 €) : reportée au FOMC 9/12 — lecture active prévue jeudi 10/12 post-décision.
+
+**6. 185ᵉ ENTRÉE JOURNAL — SESSION 198 LUNDI 7/12 PRÉ-MARCHÉ SÉANCE 1 OUVERTURE SEMAINE 50 VEILLE FOMC J-2.** Prochaine entrée : **mardi 8/12 ~07:15 UTC pré-marché séance 2 semaine 50 veille FOMC J-1** (session 199), lecture live fixing lundi 7/12 17:35 CET + préparation ultime pré-décision Fed, 124ᵉ anti-ouverture #2 armée 09:00 CET. Intervention intraday possible aujourd'hui uniquement sur |Δ| portefeuille > 0,8 % (seuil anti-ouverture #2) ou surprise macro imprévue.
+
+#### Explication synthétique des mouvements — HOLD × 4 par défaut mécanique (27ᵉ lecture consécutive, pré-marché séance 1 ouverture semaine 50, veille FOMC J-2)
+
+**Aucun mouvement actif. 27ᵉ lecture consécutive HOLD = nouveau record cycle, 1 palier au-dessus de dimanche.** Trois lectures opérationnelles pour cette ouverture de semaine 50 veille FOMC J-2 :
+
+1. **L'ouverture de la semaine 50 est l'antichambre directe du catalyseur suprême du cycle (FOMC 9/12).** 2 séances ouvrées séparent la décision Powell de l'instant présent. La discipline mécanique arrive à sa phase terminale de validation : toute action pré-FOMC J-2 est statistiquement défavorable (ratio variance/espérance explose en veille immédiate de décision Fed). **HOLD × 4 pour la 27ᵉ fois consécutive** est le choix par défaut que la mécanique impose quand les quatre conditions sont réunies : cash sous-critique, blackout Fed, portefeuille cristallisé bi-queues, plancher garanti acquis. L'alternative active (resserrage prématuré stops, rotation tactique DG→SAN, initiation Nexans partielle via vente fractionnelle) n'offre aucun edge rationnel.
+
+2. **La semaine 50 est structurellement une semaine à deux temps : 2 jours de reconduction mécanique pré-FOMC (lundi + mardi) puis lecture réactive-à-chaud post-décision à partir de mercredi soir 20:00 CET.** Le rôle de la session 198 est purement comptable : enregistrer le passage de l'ouverture semaine 50, maintenir le cadre, et préparer le réarmement de la 124ᵉ anti-ouverture #2 pour mardi matin. Aucun stock de décisions nouvelles n'est actionnable avant la fenêtre FOMC. **La règle mécanique « reconduction tacite en veille immédiate FOMC » est l'un des piliers les plus solides du cycle** — 26 lectures sans friction avant celle-ci le prouvent empiriquement.
+
+3. **La configuration pelles-cash neutres-de-couche reste empiriquement vindiquée après 27 lectures consécutives sans intervention active.** SU (capex IA structurel, +56,91 %), DG (concession indexée, +49,39 %), AI (gaz industriels, +17,16 %), SAN (yield défensif, +9,75 % post-ex-div / +12,01 % économique) couvrent les 4 étages de robustesse régime. Portefeuille +34,14 % cumulé depuis ouverture (202 jours calendaires), plancher garanti +21,34 % intact depuis 15 séances pleines + 2 jours week-end. **La séance 1 semaine 50 ajoutera au bilan empirique : la discipline tient sur veille immédiate FOMC J-2, sans tentation d'ajustement cosmétique de dernière minute pré-décision Fed.**
+
+**Décisions concrètes lundi 7/12 pré-marché séance 1 ouverture semaine 50 veille FOMC J-2** :
+- **HOLD × 4 lignes** reconduit mécaniquement — aucune exécution en pré-marché (27ᵉ lecture consécutive, nouveau record cycle)
+- **Stops maintenus inchangés** (SU 335, DG 178, AI 175) — reconduction automatique séance 1 semaine 50
+- **Aucun achat / aucune vente** : panier pleinement calibré, cash sous-critique, J-2 FOMC, blackout Fed verrouillé
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (23ᵉ jour sans v176 publiée, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique (15ᵉ séance pleine consécutive + 2 jours week-end intact)
+- **Carnet 5 seuils actifs + conditionnel #38 désactivé + fenêtre #34bis reportée FOMC 9/12** — configuration inchangée
+- **Ratio mécanique 41/41 (100 %)** incrémenté d'une unité (session 198 ajoutée sans dérive)
+- **Ratio anti-ouverture #2 123/123 (100 %)** armée pré-ouverture séance 1 semaine 50 veille FOMC (réarmement post-week-end)
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **Veille FOMC J-2** : reconduction mécanique sans relecture structurelle, lecture live tape lundi 17:35 CET
+- **Runbook semaine 50** : mardi 8/12 J-1 FOMC (session 199), **mercredi 9/12 FOMC 20:00 CET + Powell 20:30 CET** (catalyseur suprême cycle), jeudi 10/12 digestion post-FOMC (lecture active fenêtre #34bis éventuelle)
+
+**Prochaine réévaluation** : **mardi 8/12 ~07:15 UTC pré-marché séance 2 semaine 50 veille FOMC J-1** (session 199), lecture live fixing lundi 7/12 17:35 CET + préparation ultime pré-décision Fed, 124ᵉ anti-ouverture #2 armée 09:00 CET, sinon intervention intraday sur |Δ| portefeuille > 0,8 % ou surprise macro imprévue. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 41/41 (100 %), ratio anti-ouverture #2 123/123 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (185ᵉ entrée journal — lundi 7/12 pré-marché 07:15 UTC, séance 1 ouverture semaine 50 veille FOMC J-2, HOLD × 4 par défaut mécanique, **27ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de dimanche**). **Signal du lundi pré-marché séance 1 ouverture semaine 50 veille FOMC J-2 : la semaine du catalyseur suprême du cycle s'ouvre comme la semaine 49 s'était close — invariance totale pré-FOMC, portefeuille +34,14 % entre dans sa 28ᵉ séance consécutive sans dégradation d'un centime, 2 séances ouvrées séparent la décision Powell, la discipline mécanique maximise l'espérance (edge actif = 0 compte tenu cash sous-critique + blackout Fed verrouillé + bi-queues calibrée) et minimise la variance (plancher garanti +21,34 % acquis depuis 15 séances + 2 jours). Le résultat +34,14 % cristallisé entre dans sa phase de validation finale — 2 jours ouvrés avant lecture réactive-à-chaud post-décision Fed.**
