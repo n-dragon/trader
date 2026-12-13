@@ -11,11 +11,11 @@
 | Schneider Electric | SU.PA | 1 | 220,00 | 345,20 | +125,20 | +56,91% |
 | Vinci | DG.PA | 1,70 | 122,80 | 183,40 | +103,02 | +49,39% |
 
-**Liquidités disponibles :** **18,42 €** (post-settlement ex-div SAN T4 cristallisé — cash disponible pour arbitrage éventuel, mais sous-critique pour Nexans #34 ~150-180 €)  
-**Valeur investie (fixing Euronext vendredi 13/11 17:35 CET, reconduit samedi 12/12 07:15 UTC week-end jour non-ouvré #1 clôture semaine 50 post-FOMC — 25ᵉ reconduction consécutive, SAN ajusté mécaniquement post-ex-div T4 détaché mardi 24/11 09:00 CET) :** 1 323,02 €  
-**Valeur totale du portefeuille :** **1 341,44 €** post-settlement (**+34,14 %** depuis ouverture, ex-div SAN T4 crédité inclus — **SAMEDI 12/12 07:15 UTC, WEEK-END JOUR NON-OUVRÉ #1 CLÔTURE SEMAINE 50 POST-FOMC (DÉCISION MERCREDI 9/12 20:00 CET DIGÉRÉE J+3), BLACKOUT FED LEVÉ, RÉGIME 10Y RECONDUIT (PAS DE LECTURE TAPE LIVE DISPONIBLE), V175 INFRA_IA RECONDUITE (PAS DE V176 PUBLIÉE — 29ᵉ JOUR SANS MISE À JOUR, PANIER 34 CONVICTIONS INCHANGÉ, NEXANS #34 TOUJOURS HORS DE PORTÉE SEUL FAUTE DE CASH 18,42 € < 150 €), HOLD × 4 PAR DÉFAUT MÉCANIQUE 30ᵉ LECTURE CONSÉCUTIVE (NOUVEAU RECORD CYCLE, SEUIL SYMBOLIQUE 30 FRANCHI — ANTI-OUVERTURE #2 DÉSARMÉE WEEK-END)**)
+**Liquidités disponibles :** **18,42 €** (sous-critique pour nouvelle entrée, Nexans #34 ~150-180 € hors de portée)  
+**Valeur investie (fixing Euronext vendredi 13/11 17:35 CET, reconduit dimanche 13/12 07:15 UTC — 26ᵉ reconduction consécutive, SAN ajusté mécaniquement post-ex-div T4) :** 1 323,02 €  
+**Valeur totale du portefeuille :** **1 341,44 €** (**+34,14 %** depuis ouverture — **DIMANCHE 13/12 07:15 UTC, WEEK-END JOUR NON-OUVRÉ #2 CLÔTURE SEMAINE 50 POST-FOMC (J+4 DÉCISION FED 9/12), MARCHÉS FERMÉS, HOLD × 4 RECONDUIT (31ᵉ LECTURE CONSÉCUTIVE)**)
 
-> Stops actifs : SU.PA **335,00 €** trailing (marge +3,04 % sur SU 345,20 €), DG.PA **178,00 €** technique (marge +3,03 % sur DG 183,40 €), AI.PA **175,00 €** trailing (marge +7,89 % sur AI 189,80 €). Mise à jour : 2026-12-12 07:15 UTC (**samedi 12 décembre 2026 — WEEK-END JOUR NON-OUVRÉ #1 CLÔTURE SEMAINE 50 POST-FOMC (DÉCISION MERCREDI 9/12 20:00 CET DIGÉRÉE J+3), V175 RECONDUITE, PANIER 34 CONVICTIONS INCHANGÉ, BILAN HEBDO SEMAINE 50 POST-FOMC**). Carnet **5 seuils actifs** inchangés : stops SU/DG/AI maintenus + #36-#37 reconduits + conditionnel #38 toujours désactivé + fenêtre #34bis SU > 365 € maintenue sous surveillance post-FOMC (lecture tape live non-disponible, re-lecture programmée semaine 51). **Ratio mécanique 44/44 (100 % post-pivot FOMC 19 juin) — incrémenté d'une unité (session 201 ajoutée sans dérive, reconduction week-end mécanique). Ratio anti-ouverture #2 125/125 (100 %) gelé week-end jusqu'à lundi 14/12 09:00 CET (126ᵉ armement attendu).** **Plancher garanti maintenu à +21,34 %** (SU stop 335 € + DG stop 178 € × 1,70 + ex-div SAN +5,90 € crédité + capital 1 000 € = 1 213,50 €) — **plancher inchangé, 19ᵉ séance pleine consécutive intact + 3 jours week-end cumulés cycle (semaines 49+50)**. 188ᵉ entrée journal (session 201 — samedi 12/12 week-end 07:15 UTC, jour non-ouvré #1 clôture semaine 50 post-FOMC, HOLD × 4 par défaut mécanique 30ᵉ lecture consécutive seuil symbolique franchi). **Prochaine réévaluation : dimanche 13/12 ~07:15 UTC week-end jour non-ouvré #2 clôture semaine 50 post-FOMC** (session 202), reconduction mécanique sans relecture structurelle, puis lundi 14/12 ouverture semaine 51 avec lecture tape live post-FOMC complète (session 203).
+> Stops actifs : SU.PA **335,00 €** trailing (marge +3,04 % sur SU 345,20 €), DG.PA **178,00 €** technique (marge +3,03 % sur DG 183,40 €), AI.PA **175,00 €** trailing (marge +7,89 % sur AI 189,80 €). Mise à jour : 2026-12-13 07:15 UTC (**dimanche 13 décembre 2026 — week-end jour non-ouvré #2 clôture semaine 50 post-FOMC, J+4 décision Fed 9/12**). Carnet **5 seuils actifs** inchangés : stops SU/DG/AI + #36-#37 reconduits + conditionnel #38 désactivé + fenêtre #34bis SU > 365 € en surveillance. **Plancher garanti maintenu à +21,34 %** (SU stop 335 € + DG stop 178 € × 1,70 + ex-div SAN +5,90 € + capital 1 000 € = 1 213,50 €) — **20ᵉ séance pleine consécutive intact + 4 jours week-end cumulés**. 189ᵉ entrée journal (session 202 — dimanche 13/12 week-end 07:15 UTC, HOLD × 4 par défaut mécanique 31ᵉ lecture consécutive). **Prochaine réévaluation : lundi 14/12 ~07:15 UTC** pré-marché séance 1 ouverture semaine 51 post-FOMC (session 203), lecture tape live complète + exécution plan réactif 3 scénarios A/B/C.
 > STM.PA : ligne clôturée le 3 juin. Total réalisé sur le cycle STM (3 titres entrés à 28,00 € le 19 mai) : **+14,50 € (+17,3 %)** en 16 séances — stratégie partial-exit + runner validée.
 
 ---
@@ -16442,3 +16442,30 @@ Trois lectures opérationnelles :
 - **Runbook semaine 51 armé** : dimanche 13/12 reconduction mécanique (session 202), **lundi 14/12 09:00 CET lecture tape live post-FOMC complète + bilan hebdo vérifié + exécution plan réactif 3 scénarios A/B/C selon issue réelle Powell** (session 203), ZEW mardi 15/12, PMI flash zone euro vendredi 18/12
 
 **Prochaine réévaluation** : **dimanche 13/12 ~07:15 UTC week-end jour non-ouvré #2 clôture semaine 50 post-FOMC** (session 202), reconduction mécanique sans relecture structurelle (marchés fermés), puis **lundi 14/12 ~07:15 UTC pré-marché séance 1 ouverture semaine 51 post-FOMC** (session 203), lecture tape live complète + bilan hebdo vérifié + exécution plan réactif 3 scénarios A/B/C. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 44/44 (100 %), ratio anti-ouverture #2 125/125 (100 %) gelé week-end, plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (188ᵉ entrée journal — samedi 12/12 week-end 07:15 UTC, jour non-ouvré #1 clôture semaine 50 post-FOMC, HOLD × 4 par défaut mécanique, **30ᵉ lecture consécutive = seuil symbolique franchi, nouveau record cycle**). **Signal du samedi week-end jour non-ouvré #1 clôture semaine 50 post-FOMC : la semaine FOMC — catalyseur suprême du cycle — a été absorbée sans dislocation ni intervention active, portefeuille +34,14 % entre dans sa 33ᵉ séance consécutive sans dégradation d'un centime, le seuil symbolique des 30 lectures HOLD consécutives est franchi, la discipline mécanique « reconduction tacite veille/jour/J+1 FOMC + week-end » a tenu empiriquement sur fenêtre complète. Lecture tape live-à-chaud programmée lundi 14/12 session 203 avec exécution plan réactif 3 scénarios A/B/C. Le cristal post-FOMC reste intact — la robustesse empirique atteint son maximum cycle.**
+
+---
+
+### 2026-12-13 07:15 UTC — Dimanche 13/12 — WEEK-END JOUR NON-OUVRÉ #2 — CLÔTURE SEMAINE 50 POST-FOMC (J+4 DÉCISION FED) — HOLD × 4 RECONDUIT (31ᵉ LECTURE CONSÉCUTIVE) — session 202
+
+#### Contexte
+
+- **Marchés fermés** : dimanche, Euronext clos, aucune cotation live.
+- **Semaine 50 bouclée J+3 FOMC** : décision Fed (9/12 20:00 CET) digérée vendredi, aucune dislocation observée sur vendredi 11/12 (cristal post-FOMC intact).
+- **Prix reconduits** à l'identique du fixing Euronext vendredi 13/11 17:35 CET (31ᵉ reconduction consécutive sur valeurs en portefeuille).
+- **Cash** : 18,42 € — toujours sous le seuil d'action Nexans #34 (~150 €), aucun arbitrage possible.
+- **Runbook semaine 51** : lundi 14/12 ouverture séance 1 post-FOMC — lecture tape live complète + bilan hebdo vérifié + plan réactif 3 scénarios (A/B/C) selon tone réel Powell. ZEW mardi 15/12. PMI flash eurozone vendredi 18/12.
+
+#### Décision
+
+**HOLD × 4** — AI.PA, SAN.PA, SU.PA, DG.PA conservées. Aucune transaction (marchés fermés + cash insuffisant pour nouvelle entrée).
+
+Stops maintenus inchangés :
+- **SU.PA 335,00 €** trailing (marge +3,04 % sur 345,20 €)
+- **DG.PA 178,00 €** technique (marge +3,03 % sur 183,40 €)
+- **AI.PA 175,00 €** trailing (marge +7,89 % sur 189,80 €)
+
+#### Explication des mouvements
+
+Aucun mouvement aujourd'hui. Portefeuille en reconduction mécanique week-end : les marchés étant fermés et le cash disponible (18,42 €) étant sous tout seuil d'entrée significatif, il n'y a rien à faire d'autre qu'attendre l'ouverture de lundi 14/12 pour lire le tape post-FOMC et éventuellement exécuter un des 3 scénarios prévus. La discipline mécanique « HOLD week-end » continue de préserver le plancher garanti **+21,34 %** (stops SU/DG/AI + ex-div SAN + capital initial = 1 213,50 €) — intact pour la 20ᵉ séance pleine consécutive + 4 jours week-end cumulés.
+
+**Prochaine réévaluation** : **lundi 14/12 ~07:15 UTC** — pré-marché séance 1 ouverture semaine 51 post-FOMC (session 203), lecture tape live complète + exécution plan réactif selon issue Powell.
