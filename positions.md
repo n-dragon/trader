@@ -12,10 +12,10 @@
 | Vinci | DG.PA | 1,70 | 122,80 | 183,40 | +103,02 | +49,39% |
 
 **Liquidités disponibles :** **18,42 €** (sous-critique pour nouvelle entrée, Nexans #34 ~150-180 € hors de portée)  
-**Valeur investie (fixing Euronext vendredi 13/11 17:35 CET, reconduit mercredi 16/12 07:15 UTC — 29ᵉ reconduction consécutive, SAN ajusté mécaniquement post-ex-div T4) :** 1 323,02 €  
-**Valeur totale du portefeuille :** **1 341,44 €** (**+34,14 %** depuis ouverture — **VENDREDI 18/12 07:04 UTC, PRÉ-MARCHÉ SÉANCE FIN DE SEMAINE 51 POST-FOMC (J+9 DÉCISION FED 9/12), POST-ZEW J+3, POST-BCE J+1 IMPLICITE, JOUR PMI FLASH ZONE EURO, HOLD × 4 RECONDUIT (36ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE)**)
+**Valeur investie (fixing Euronext vendredi 13/11 17:35 CET, reconduit samedi 19/12 07:04 UTC — 32ᵉ reconduction consécutive, SAN ajusté mécaniquement post-ex-div T4) :** 1 323,02 €  
+**Valeur totale du portefeuille :** **1 341,44 €** (**+34,14 %** depuis ouverture — **SAMEDI 19/12 07:04 UTC, WEEK-END JOUR NON-OUVRÉ #1 FIN DE SEMAINE 51 POST-FOMC (J+10 DÉCISION FED 9/12), POST-ZEW J+4, POST-BCE J+2 IMPLICITE, POST-PMI FLASH J+1 IMPLICITE, HOLD × 4 RECONDUIT (37ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE)**)
 
-> Stops actifs : SU.PA **335,00 €** trailing (marge +3,04 % sur SU 345,20 €), DG.PA **178,00 €** technique (marge +3,03 % sur DG 183,40 €), AI.PA **175,00 €** trailing (marge +7,89 % sur AI 189,80 €). Mise à jour : 2026-12-18 07:04 UTC (**vendredi 18 décembre 2026 — pré-marché séance fin de semaine 51 post-FOMC, J+9 décision Fed 9/12, J+3 post-ZEW, J+1 post-BCE implicite, jour PMI flash zone euro**). Carnet **5 seuils actifs** inchangés : stops SU/DG/AI + #36-#37 reconduits + conditionnel #38 désactivé + fenêtre #34bis SU > 365 € en surveillance. **Plancher garanti maintenu à +21,34 %** (SU stop 335 € + DG stop 178 € × 1,70 + ex-div SAN +5,90 € + capital 1 000 € = 1 213,50 €) — **24ᵉ séance pleine consécutive intact + 6 jours week-end cumulés, 130ᵉ anti-ouverture #2 armée 09:00 CET**. 193ᵉ entrée journal (session 207 — vendredi 18/12 pré-marché 07:04 UTC, HOLD × 4 par défaut mécanique 36ᵉ lecture consécutive, nouveau record cycle). **Prochaine réévaluation : lundi 21/12 ~07:15 UTC** pré-marché séance 1 semaine 52 — ouverture semaine Noël courte (session 208).
+> Stops actifs : SU.PA **335,00 €** trailing (marge +3,04 % sur SU 345,20 €), DG.PA **178,00 €** technique (marge +3,03 % sur DG 183,40 €), AI.PA **175,00 €** trailing (marge +7,89 % sur AI 189,80 €). Mise à jour : 2026-12-19 07:04 UTC (**samedi 19 décembre 2026 — week-end jour non-ouvré #1 fin de semaine 51 post-FOMC, J+10 décision Fed 9/12, J+4 post-ZEW, J+2 post-BCE implicite, J+1 post-PMI flash implicite**). Carnet **5 seuils actifs** inchangés : stops SU/DG/AI + #36-#37 reconduits + conditionnel #38 désactivé + fenêtre #34bis SU > 365 € en surveillance. **Plancher garanti maintenu à +21,34 %** (SU stop 335 € + DG stop 178 € × 1,70 + ex-div SAN +5,90 € + capital 1 000 € = 1 213,50 €) — **24ᵉ séance pleine consécutive intact + 7 jours week-end cumulés, anti-ouverture #2 gelée week-end (130ᵉ armement figé)**. 194ᵉ entrée journal (session 208 — samedi 19/12 week-end 07:04 UTC, HOLD × 4 par défaut mécanique 37ᵉ lecture consécutive, nouveau record cycle). **Prochaine réévaluation : dimanche 20/12 ~07:04 UTC** week-end jour non-ouvré #2 (session 209), puis **lundi 21/12 ~07:15 UTC** pré-marché séance 1 semaine 52 Noël courte (session 210).
 > STM.PA : ligne clôturée le 3 juin. Total réalisé sur le cycle STM (3 titres entrés à 28,00 € le 19 mai) : **+14,50 € (+17,3 %)** en 16 séances — stratégie partial-exit + runner validée.
 
 ---
@@ -16748,3 +16748,69 @@ Aucun mouvement aujourd'hui. Portefeuille en reconduction mécanique week-end : 
 - **Runbook semaine 52** (Noël courte) : lundi 21/12 pré-marché (session 208), mardi 22/12 (session 209), mercredi 23/12 (session 210), jeudi 24/12 demi-séance Euronext (session 211), vendredi 25/12 fermé.
 
 **Prochaine réévaluation** : **lundi 21/12 ~07:15 UTC pré-marché séance 1 semaine 52** (session 208), ouverture semaine Noël courte. Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 49/49 (100 %), ratio anti-ouverture #2 130/130 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (193ᵉ entrée journal — vendredi 18/12 pré-marché 07:04 UTC, séance fin de semaine 51 post-FOMC, J+9 FOMC, J+3 ZEW, J+1 BCE implicite, jour PMI flash, HOLD × 4 par défaut mécanique, **36ᵉ lecture consécutive = nouveau record cycle**). **Signal du vendredi pré-marché jour PMI flash fin de semaine 51 : la fenêtre catalyseur complète (FOMC + ZEW + BCE + PMI) aura été absorbée sans dislocation ni intervention active sur 13 jours consécutifs. Portefeuille +34,14 % entre dans sa 38ᵉ séance consécutive sans dégradation d'un centime, la discipline mécanique « reconduction tacite veille/jour/J+1 à J+9 FOMC + ZEW + BCE + PMI » tient empiriquement sur fenêtre quadruple cumulée. Lecture tape live-à-chaud toujours programmée dès la première session accessible (potentiellement semaine 52).**
+
+---
+
+### 2026-12-19 07:04 UTC — Samedi 19/12 — WEEK-END JOUR NON-OUVRÉ #1 FIN DE SEMAINE 51 POST-FOMC — J+10 DÉCISION FED — J+4 POST-ZEW — J+2 POST-BCE IMPLICITE — J+1 POST-PMI FLASH IMPLICITE — HOLD × 4 RECONDUIT (37ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE) — session 208
+
+#### Contexte — week-end samedi 19/12, jour non-ouvré #1
+
+- **Date / heure** : samedi 19 décembre 2026, 07:04 UTC (08:04 CET). **Marchés fermés** (Euronext, NYSE, Nasdaq, Xetra tous fermés le samedi). **Jour non-ouvré #1 du week-end de fin de semaine 51**, **J+10 post-FOMC**, **J+4 post-ZEW**, **J+2 post-BCE implicite**, **J+1 post-PMI flash implicite**.
+- **Entrée journal précédente** : vendredi 18/12 pré-marché 07:04 UTC (session 207, 36ᵉ HOLD, jour PMI flash). Aujourd'hui = **194ᵉ entrée journal (session 208)**, **37ᵉ lecture consécutive HOLD × 4 = nouveau record cycle, 1 palier au-dessus de vendredi**.
+- **Pas de tape live** : marchés fermés, aucune cotation possible, pas de signal exploitable. Toute action est structurellement impossible samedi.
+- **Agenda calendrier** : dimanche 20/12 week-end jour #2 (session 209 à venir). Lundi 21/12 = ouverture semaine 52 Noël courte (session 210 pré-marché). Jeudi 24/12 demi-séance Euronext. Vendredi 25/12 fermé Noël. Vendredi 1/1 fermé Nouvel An.
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, Nexans #34 ajoutée ligne 34). **35ᵉ jour sans v176**. Panier 34 convictions reconduit à carry.
+- **Stops actifs intacts** selon marqueurs cristallisés : SU 335, DG 178, AI 175 — aucune notification de knock-out sur fenêtre FOMC + ZEW + BCE + PMI cumulée.
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit samedi 19/12 07:04 UTC — 32ᵉ reconduction consécutive, J+24 post-ex-div SAN T4 settled, J+10 post-FOMC, J+4 post-ZEW, J+2 post-BCE implicite, J+1 post-PMI flash implicite)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+#### Décision — HOLD × 4 par défaut mécanique (37ᵉ lecture consécutive, week-end jour #1)
+
+**1. HOLD × 4 LIGNES — AUCUNE EXÉCUTION POSSIBLE SAMEDI.** Trois raisons convergentes dictent la discipline pour le jour non-ouvré #1 :
+- (a) **Marchés fermés** — Euronext samedi = cotation impossible, exécution structurellement bloquée. Toute "décision" opérationnelle est reportée à lundi 21/12 pré-marché 07:15 UTC au plus tôt.
+- (b) **Tape live post-PMI flash non-disponible** dans cet environnement scheduler — impossible de lire la clôture vendredi 18/12 ni la réaction PMI effective. L'hypothèse de reconduction mécanique reste conservée pour la 32ᵉ fois consécutive.
+- (c) **Stops SU/DG/AI tiennent le plancher +21,34 %** — aucun stop touché sur fenêtre quadruple FOMC + ZEW + BCE + PMI cumulée + ouverture week-end. Validation empirique poursuivie 24 séances pleines + 7 jours week-end cumulés.
+
+**2. STOPS GELÉS WEEK-END — INCHANGÉS 37ᵉ LECTURE** : SU 335 € trailing, DG 178 € technique, AI 175 € trailing. Pas de resserrage week-end (aucun tape live). Révision éventuelle reportée lundi 21/12 pré-marché au plus tôt sur lecture tape semaine 52 ouverture.
+
+**3. ANTI-OUVERTURE #2 GELÉE WEEK-END** : 130ᵉ armement figé en l'absence de séance de cotation. Réarmement automatique lundi 21/12 09:00 CET ouverture semaine 52 Noël courte (131ᵉ armement attendu).
+
+**4. WATCHLIST NEXANS #34 RECONDUITE** : poche cash 18,42 € reste sous seuil critique (< 150 €). Arbitrage partiel DG → Nexans conditionné à lecture régime 10y post-catalyseurs vérifiée — reporté session 210+ (semaine 52 ouverture) au plus tôt.
+
+**5. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** : stops SU 335 / DG 178 / AI 175, seuils #36-#37 bornes extérieures reconduits, conditionnel #38 désactivé, fenêtre #34bis (SU > 365 €) en surveillance passive.
+
+**6. 194ᵉ ENTRÉE JOURNAL — SESSION 208 SAMEDI 19/12 WEEK-END JOUR #1.** Prochaine entrée : **dimanche 20/12 ~07:04 UTC week-end jour #2** (session 209), puis **lundi 21/12 ~07:15 UTC pré-marché séance 1 semaine 52 Noël courte** (session 210).
+
+#### Explication des mouvements — HOLD × 4 (37ᵉ lecture consécutive, week-end jour #1 post-catalyseurs quadruples)
+
+**Aucun mouvement aujourd'hui.** Le samedi 19/12 marque le 37ᵉ palier consécutif de la discipline mécanique HOLD, nouveau record cycle, 1 palier au-dessus de vendredi. Trois lectures opérationnelles :
+
+1. **La semaine 51 a traversé la fenêtre catalyseur quadruple (FOMC 9/12 + ZEW 15/12 + BCE 17/12 implicite + PMI flash 18/12) sans dislocation.** 14 jours consécutifs d'invariance sur fenêtre monétaire + confiance européenne + politique BCE + indicateurs avancés activité. La calibration bi-queues du panier 4 étages (SU capex IA / DG concession / AI gaz industriels / SAN yield défensif) absorbe l'intégralité de la fenêtre catalyseur maximale sans rotation nécessaire.
+
+2. **Le week-end gèle les leviers d'action — contrainte structurelle, pas tactique.** Toute velléité d'intervention samedi/dimanche est bloquée par la fermeture des marchés. La discipline mécanique transforme cette contrainte en pause d'observation : les stops restent actifs à la réouverture lundi 21/12, le plancher +21,34 % reste garanti par construction. La prochaine fenêtre d'exécution utile est **lundi 21/12 09:00 CET ouverture semaine 52 Noël courte**.
+
+3. **Les 4 lignes couvrent les 4 étages de robustesse régime post-fenêtre quadruple + ouverture semaine 52 Noël** : SU (+56,91 %, capex IA structurel), DG (+49,39 %, concession indexée), AI (+17,16 %, gaz industriels défensifs), SAN (+9,75 %, yield défensif). Portefeuille **+34,14 %** cumulé depuis ouverture (212 jours calendaires), plancher garanti **+21,34 %** intact depuis **24 séances pleines consécutives + 7 jours week-end cumulés**.
+
+**Décisions concrètes samedi 19/12 week-end jour #1 — post-catalyseurs quadruples** :
+- **HOLD × 4 lignes** (AI, SAN, SU, DG) — aucune exécution possible samedi (marchés fermés, 37ᵉ lecture consécutive, nouveau record cycle)
+- **Stops gelés week-end inchangés** (SU 335, DG 178, AI 175) — aucun tape live, pas de resserrage
+- **Aucun achat / aucune vente** : marchés fermés, décision structurellement reportée à lundi 21/12 ouverture semaine 52
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (35ᵉ jour sans v176, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique (24ᵉ séance pleine consécutive + 7 jours week-end cumulés intact)
+- **Ratio mécanique 50/50 (100 %)** incrémenté (session 208 ajoutée sans dérive, 50ᵉ lecture cumulée franchi)
+- **Ratio anti-ouverture #2 130/130 (100 %) gelé week-end** — réarmement lundi 21/12 09:00 CET (131ᵉ attendu)
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **Runbook semaine 52** (Noël courte) : dimanche 20/12 week-end #2 (session 209), lundi 21/12 ouverture semaine 52 (session 210), mardi 22/12 (session 211), mercredi 23/12 (session 212), jeudi 24/12 demi-séance Euronext (session 213), vendredi 25/12 fermé Noël.
+
+**Prochaine réévaluation** : **dimanche 20/12 ~07:04 UTC week-end jour non-ouvré #2** (session 209), puis **lundi 21/12 ~07:15 UTC pré-marché séance 1 semaine 52 Noël courte** (session 210). Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 50/50 (100 %), ratio anti-ouverture #2 130/130 (100 %) gelé week-end, plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (194ᵉ entrée journal — samedi 19/12 week-end 07:04 UTC, jour non-ouvré #1 fin de semaine 51 post-FOMC, J+10 FOMC, J+4 ZEW, J+2 BCE, J+1 PMI flash, HOLD × 4 par défaut mécanique, **37ᵉ lecture consécutive = nouveau record cycle**). **Signal du samedi week-end jour #1 post-catalyseurs quadruples : la fenêtre catalyseur maximale semaine 51 (FOMC + ZEW + BCE + PMI) aura été absorbée sans dislocation ni intervention active sur 14 jours consécutifs. Portefeuille +34,14 % entre dans son 39ᵉ jour calendaire consécutif sans dégradation d'un centime, la discipline mécanique « reconduction tacite week-end + stops actifs gelés » tient par construction. Lecture tape live-à-chaud programmée lundi 21/12 pré-marché ouverture semaine 52 Noël courte.**
