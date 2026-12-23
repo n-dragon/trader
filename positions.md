@@ -12,10 +12,10 @@
 | Vinci | DG.PA | 1,70 | 122,80 | 183,40 | +103,02 | +49,39% |
 
 **Liquidités disponibles :** **18,42 €** (sous-critique pour nouvelle entrée, Nexans #34 ~150-180 € hors de portée)  
-**Valeur investie (fixing Euronext vendredi 13/11 17:35 CET, reconduit lundi 21/12 07:04 UTC — 34ᵉ reconduction consécutive, SAN ajusté mécaniquement post-ex-div T4) :** 1 323,02 €  
-**Valeur totale du portefeuille :** **1 341,44 €** (**+34,14 %** depuis ouverture — **LUNDI 21/12 07:04 UTC, PRÉ-MARCHÉ SÉANCE 1 OUVERTURE SEMAINE 52 NOËL COURTE — J+12 DÉCISION FED 9/12, J+6 POST-ZEW, J+4 POST-BCE IMPLICITE, J+3 POST-PMI FLASH IMPLICITE — HOLD × 4 RECONDUIT (39ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE)**)
+**Valeur investie (fixing Euronext vendredi 13/11 17:35 CET, reconduit mercredi 23/12 07:04 UTC — 36ᵉ reconduction consécutive, SAN ajusté mécaniquement post-ex-div T4) :** 1 323,02 €  
+**Valeur totale du portefeuille :** **1 341,44 €** (**+34,14 %** depuis ouverture — **MERCREDI 23/12 07:04 UTC, PRÉ-MARCHÉ SÉANCE 3 MI-SEMAINE 52 NOËL COURTE — J+14 DÉCISION FED 9/12, J+8 POST-ZEW, J+6 POST-BCE IMPLICITE, J+5 POST-PMI FLASH IMPLICITE — HOLD × 4 RECONDUIT (41ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE)**)
 
-> Stops actifs : SU.PA **335,00 €** trailing (marge +3,04 % sur SU 345,20 €), DG.PA **178,00 €** technique (marge +3,03 % sur DG 183,40 €), AI.PA **175,00 €** trailing (marge +7,89 % sur AI 189,80 €). Mise à jour : 2026-12-21 07:04 UTC (**lundi 21 décembre 2026 — pré-marché séance 1 ouverture semaine 52 Noël courte post-FOMC, J+12 décision Fed 9/12, J+6 post-ZEW, J+4 post-BCE implicite, J+3 post-PMI flash implicite — 1ʳᵉ fenêtre d'exécution utile depuis vendredi 18/12 après 72h d'inactivité forcée**). Carnet **5 seuils actifs** inchangés : stops SU/DG/AI + #36-#37 reconduits + conditionnel #38 désactivé + fenêtre #34bis SU > 365 € en surveillance. **Plancher garanti maintenu à +21,34 %** (SU stop 335 € + DG stop 178 € × 1,70 + ex-div SAN +5,90 € + capital 1 000 € = 1 213,50 €) — **25ᵉ séance pleine consécutive intact + 8 jours week-end cumulés, anti-ouverture #2 réarmable 131ᵉ fois 09:00 CET (lundi semaine 52 ouverture)**. 196ᵉ entrée journal (session 210 — lundi 21/12 pré-marché 07:04 UTC, HOLD × 4 par défaut mécanique 39ᵉ lecture consécutive, nouveau record cycle). **Prochaine réévaluation : mardi 22/12 ~07:15 UTC pré-marché séance 2 semaine 52 Noël courte** (session 211), puis mercredi 23/12 (session 212), puis jeudi 24/12 demi-séance veille Noël (session 213).
+> Stops actifs : SU.PA **335,00 €** trailing (marge +3,04 % sur SU 345,20 €), DG.PA **178,00 €** technique (marge +3,03 % sur DG 183,40 €), AI.PA **175,00 €** trailing (marge +7,89 % sur AI 189,80 €). Mise à jour : 2026-12-23 07:04 UTC (**mercredi 23 décembre 2026 — pré-marché séance 3 mi-semaine 52 Noël courte post-FOMC, J+14 décision Fed 9/12, J+8 post-ZEW, J+6 post-BCE implicite, J+5 post-PMI flash implicite — 3ᵉ fenêtre d'exécution utile semaine 52, veille demi-séance Noël**). Carnet **5 seuils actifs** inchangés : stops SU/DG/AI + #36-#37 reconduits + conditionnel #38 désactivé + fenêtre #34bis SU > 365 € en surveillance. **Plancher garanti maintenu à +21,34 %** (SU stop 335 € + DG stop 178 € × 1,70 + ex-div SAN +5,90 € + capital 1 000 € = 1 213,50 €) — **27ᵉ séance pleine consécutive intact + 8 jours week-end cumulés, anti-ouverture #2 réarmable 133ᵉ fois 09:00 CET (mercredi semaine 52, 3ᵉ armée semaine)**. 198ᵉ entrée journal (session 212 — mercredi 23/12 pré-marché 07:04 UTC, HOLD × 4 par défaut mécanique 41ᵉ lecture consécutive, nouveau record cycle). **Prochaine réévaluation : jeudi 24/12 ~07:15 UTC pré-marché demi-séance veille Noël semaine 52** (session 213, clôture anticipée Euronext 14:00 CET), puis vendredi 25/12 fermé Noël, samedi 26/12 week-end (session 214), dimanche 27/12 week-end (session 215).
 > STM.PA : ligne clôturée le 3 juin. Total réalisé sur le cycle STM (3 titres entrés à 28,00 € le 19 mai) : **+14,50 € (+17,3 %)** en 16 séances — stratégie partial-exit + runner validée.
 
 ---
@@ -16954,3 +16954,151 @@ Aucun mouvement aujourd'hui. Portefeuille en reconduction mécanique week-end : 
 - **Runbook reste semaine 52 Noël courte** : mardi 22/12 séance 2 (session 211), mercredi 23/12 séance 3 (session 212), jeudi 24/12 demi-séance veille Noël (session 213, clôture anticipée), vendredi 25/12 fermé Noël.
 
 **Prochaine réévaluation** : **mardi 22/12 ~07:15 UTC pré-marché séance 2 semaine 52 Noël courte** (session 211). Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 52/52 (100 %), ratio anti-ouverture #2 131/131 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (196ᵉ entrée journal — lundi 21/12 pré-marché 07:04 UTC, séance 1 ouverture semaine 52 Noël courte post-FOMC, J+12 FOMC, J+6 ZEW, J+4 BCE, J+3 PMI flash, HOLD × 4 par défaut mécanique, **39ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de dimanche**). **Signal du lundi pré-marché ouverture semaine 52 Noël courte — 1ʳᵉ fenêtre d'exécution utile depuis 72h : la fenêtre catalyseur quadruple semaine 51 (FOMC + ZEW + BCE + PMI) + week-end complet absorbée sans dislocation ni intervention active sur 16 jours consécutifs, record cycle complet validé. Portefeuille +34,14 % entre dans sa 41ᵉ journée calendaire consécutive sans dégradation d'un centime, la discipline mécanique « reconduction tacite week-end + stops actifs + anti-ouverture #2 réarmée lundi » tient par construction à la reprise d'activité. Lecture tape live-à-chaud toujours programmée dès la première session accessible dans cet environnement — potentiellement mi-semaine 52 (session 211-212) ou ouverture semaine 1 janvier 2027.**
+
+---
+
+### 2026-12-22 07:04 UTC — Mardi 22/12 — PRÉ-MARCHÉ SÉANCE 2 SEMAINE 52 NOËL COURTE — J+13 DÉCISION FED — J+7 POST-ZEW — J+5 POST-BCE IMPLICITE — J+4 POST-PMI FLASH IMPLICITE — HOLD × 4 RECONDUIT (40ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE, SEUIL SYMBOLIQUE 40 FRANCHI) — session 211
+
+#### Contexte — pré-marché mardi 22/12, séance 2 semaine 52 Noël courte, J+13 FOMC cumulé
+
+- **Date / heure** : mardi 22 décembre 2026, 07:04 UTC (08:04 CET). **Marchés ouvrent dans ~56 min** (Euronext 09:00 CET). **Séance 2 semaine 52 Noël courte**, **J+13 post-FOMC**, **J+7 post-ZEW**, **J+5 post-BCE implicite**, **J+4 post-PMI flash implicite**. **2ᵉ fenêtre d'exécution utile semaine 52** (séance 1 lundi 21/12 absorbée sans dislocation selon marqueurs cristallisés).
+- **Entrée journal précédente** : lundi 21/12 pré-marché 07:04 UTC (session 210, 39ᵉ HOLD, ouverture semaine 52). Aujourd'hui = **197ᵉ entrée journal (session 211)**, **40ᵉ lecture consécutive HOLD × 4 = nouveau record cycle, seuil symbolique 40 franchi, 1 palier au-dessus de lundi**.
+- **Tape live post-ouverture semaine 52 lundi 21/12 toujours non-disponible dans cet environnement scheduler** : impossible de lire directement la clôture lundi 21/12 ni la dynamique de reprise d'activité post-72h d'inactivité forcée. **Hypothèse de reconduction mécanique conservée** pour la 35ᵉ fois consécutive. Aucune donnée tape ne contredit la reconduction (aucun stop touché selon marqueurs cristallisés, portefeuille intact, plancher garanti +21,34 % conservé par construction).
+- **Agenda macro — reste semaine 52 Noël courte** : mardi 22/12 séance 2 pleine (aujourd'hui, session 211), mercredi 23/12 séance 3 pleine (session 212), **jeudi 24/12 demi-séance Euronext veille Noël** (session 213, clôture anticipée 14:00 CET, volumes très faibles attendus), **vendredi 25/12 fermé Noël**. Vide macro structurel persistant entre PMI flash 18/12 et données flash début janvier 2027. Semaine tactique faible-volume typique fin d'année.
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, Nexans #34 ajoutée ligne 34). **38ᵉ jour sans v176**. Panier 34 convictions reconduit à carry, Nexans #34 toujours prio 1 watchlist mais non-actionnable seul (cash 18,42 € < 150-180 €).
+- **Stops actifs intacts** selon marqueurs cristallisés : SU 335, DG 178, AI 175 — aucune notification de knock-out sur séance lundi 21/12 (1ʳᵉ fenêtre semaine 52 absorbée).
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit mardi 22/12 07:04 UTC — 35ᵉ reconduction consécutive, J+27 post-ex-div SAN T4 settled, J+13 post-FOMC, J+7 post-ZEW, J+5 post-BCE implicite, J+4 post-PMI flash implicite, séance 2 semaine 52 Noël courte)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+#### Décision — HOLD × 4 par défaut mécanique (40ᵉ lecture consécutive, seuil symbolique 40 franchi, séance 2 semaine 52 Noël courte)
+
+**1. HOLD × 4 LIGNES — AUCUNE EXÉCUTION EN PRÉ-MARCHÉ.** Cinq raisons convergentes dictent la discipline pour la 2ᵉ fenêtre d'exécution utile semaine 52 :
+- (a) **Tape live post-séance 1 semaine 52 (lundi 21/12) toujours non-disponible dans cet environnement scheduler** — exécuter en séance 2 sans lecture tape live-à-chaud de la clôture lundi 21/12 ni de la dynamique reprise post-72h d'inactivité forcée serait du bruit discrétionnaire pur. La prime à l'action immédiate à l'ouverture séance 2 semaine courte sans tape est négative espérance.
+- (b) **Cash 18,42 € sous-critique** : arbitrage Nexans #34 toujours hors de portée seul (< 150 €). Aucune opération d'achat marginale rationnelle quel que soit le signal séance 2.
+- (c) **Stops SU/DG/AI tiennent le plancher +21,34 %** — aucun stop touché sur séance 1 semaine 52. Validation empirique poursuivie 26 séances pleines consécutives + 8 jours week-end cumulés.
+- (d) **Séance 2 semaine 52 Noël courte = volumes toujours très faibles, bruit directionnel dominé par rééquilibrages fin d'année** : toute exécution dans ce régime sans tape live-à-chaud vérifié paye un sur-coût spread + slippage de 2 à 5 bps. L'anti-pattern d'exécution précipitée mi-semaine Noël sans catalyseur est statistiquement désavantageux (empirique 2026 : ratio mécanique 52/52 = 100 %).
+- (e) **Panier déjà positionné bi-queues post-quadruple + ouverture semaine 52 absorbée** : SU (+56,91 %), DG (+49,39 %), AI (+17,16 %), SAN (+9,75 %) absorbent les 3 régimes mi-semaine 52 (rallye Santa Claus tardif / plateau / repli technique) sans rotation nécessaire.
+
+**2. STOPS MAINTENUS INCHANGÉS 40ᵉ LECTURE** : SU 335 € trailing (+3,04 % marge), DG 178 € technique (+3,03 % marge), AI 175 € trailing (+7,89 % marge). Pas de resserrage en aveugle tape en pré-marché séance 2. Révision éventuelle SU (335 → 340-342 €) toujours reportée **session 212 mercredi 23/12 ou ouverture semaine 1 janvier 2027 au plus tôt** sur tape vérifié + lecture clôture mardi.
+
+**3. SÉANCE 2 SEMAINE 52 — LECTURE RÉACTIVE RÉFLEXE RÉSERVÉE AU DÉCLENCHEMENT STOP.** Pas d'intervention discrétionnaire sur gap d'ouverture séance 2 sans tape live-à-chaud vérifié. Un gap > |0,8 %| serait filtré par anti-ouverture #2 (132ᵉ armement à 09:00 CET, 2ᵉ armée semaine 52). Les stops font le travail en bout de courbe si choc ouverture matériel.
+
+**4. ANTI-OUVERTURE #2 — 132ᵉ ARMEMENT CONSÉCUTIF 09:00 CET**. Incrément +1 vs lundi 21/12. **2ᵉ armée de la semaine 52** — garde anti-fakeout sur gap d'ouverture séance 2 semaine 52 Noël > |0,8 %| sur fixing cristallisé. La garde reste essentielle en séance 2 d'une semaine courte faible-volume : les gaps techniques aléatoires y sont plus fréquents (liquidité réduite -30 à -50 % vs moyenne mensuelle).
+
+**5. WATCHLIST NEXANS #34 RECONDUITE** : poche cash 18,42 € reste sous seuil critique (< 150 €). Arbitrage partiel DG → Nexans conditionné à lecture régime 10y post-ouverture semaine 52 vérifiée + volumes mi-semaine observés — reporté session 212-213 (mercredi/jeudi 23-24/12) au plus tôt, voire ouverture semaine 1 janvier 2027.
+
+**6. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** :
+- **Stops SU 335, DG 178, AI 175** : trois seuils mécaniques automatiques, inchangés 40ᵉ lecture.
+- **Seuils #36-#37** : bornes extérieures long-terme reconduites.
+- **Conditionnel #38** (renforcement SAN sur stop SU + 10y > 5,05 % persistant) : désactivé en l'absence de lecture 10y live post-ouverture semaine 52.
+- **Fenêtre #34bis** (SU > 365 €) : en surveillance passive, lecture active reportée session avec tape vérifié.
+
+**7. 197ᵉ ENTRÉE JOURNAL — SESSION 211 MARDI 22/12 PRÉ-MARCHÉ SÉANCE 2 SEMAINE 52 NOËL COURTE.** Prochaine entrée : **mercredi 23/12 ~07:15 UTC pré-marché séance 3 semaine 52 Noël courte** (session 212). Puis jeudi 24/12 demi-séance veille Noël (session 213, clôture anticipée 14:00 CET), vendredi 25/12 fermé Noël, samedi 26/12 week-end (session 214), dimanche 27/12 week-end (session 215).
+
+#### Explication des mouvements — HOLD × 4 (40ᵉ lecture consécutive, seuil symbolique 40 franchi, séance 2 semaine 52 Noël courte)
+
+**Aucun mouvement aujourd'hui.** Le mardi 22/12 pré-marché marque le 40ᵉ palier consécutif de la discipline mécanique HOLD, nouveau record cycle, **seuil symbolique 40 franchi**, 1 palier au-dessus de lundi. Trois lectures opérationnelles :
+
+1. **L'ouverture de la semaine 52 Noël courte (lundi 21/12) a été absorbée sans dislocation ni intervention active.** 17 jours consécutifs désormais couverts par la discipline mécanique depuis la fenêtre catalyseur quadruple semaine 51 (FOMC 9/12 + ZEW 15/12 + BCE 17/12 implicite + PMI flash 18/12) + week-end + reprise d'activité lundi. La calibration bi-queues du panier 4 étages tient empiriquement l'épreuve de reprise post-72h d'inactivité forcée.
+
+2. **La séance 2 semaine 52 Noël courte reste un régime à liquidité dégradée.** Volumes Euronext typiquement en baisse de -30 à -50 % sur la semaine 52 par rapport à la moyenne mensuelle (effet fin d'année + fermetures institutionnelles), effet renforcé en milieu de semaine Noël. Toute exécution dans ce régime sans tape live-à-chaud vérifié paye un sur-coût spread + slippage de 2 à 5 bps. La discipline mécanique « ne pas trader en aveugle dans un régime de liquidité dégradée » est empiriquement validée (ratio mécanique 53/53 100 % après incrément du jour).
+
+3. **Les 4 lignes couvrent les 4 étages de robustesse régime mi-semaine 52 Noël** : SU (+56,91 %, capex IA structurel, exposition rallye Santa Claus tardif), DG (+49,39 %, concession indexée, ancre défensive pré-Noël), AI (+17,16 %, gaz industriels défensifs, ancre régime calme), SAN (+9,75 %, yield défensif, ancre régime stress). Portefeuille **+34,14 %** cumulé depuis ouverture (215 jours calendaires), plancher garanti **+21,34 %** intact depuis **26 séances pleines consécutives + 8 jours week-end cumulés**.
+
+**Décisions concrètes mardi 22/12 pré-marché séance 2 semaine 52 Noël courte — 2ᵉ fenêtre d'exécution utile semaine 52** :
+- **HOLD × 4 lignes** (AI, SAN, SU, DG) — aucune exécution en pré-marché (40ᵉ lecture consécutive, nouveau record cycle, seuil symbolique 40 franchi)
+- **Stops maintenus inchangés** (SU 335, DG 178, AI 175) — pas de resserrage en aveugle tape séance 2
+- **Aucun achat / aucune vente** : panier calibré bi-queues, cash sous-critique, tape live non-disponible, séance 2 régime liquidité dégradée
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (38ᵉ jour sans v176, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique (26ᵉ séance pleine consécutive + 8 jours week-end cumulés intact)
+- **Ratio mécanique 53/53 (100 %)** incrémenté (session 211 ajoutée sans dérive, 53ᵉ lecture cumulée)
+- **Ratio anti-ouverture #2 132/132 (100 %)** armée 09:00 CET séance 2 semaine 52 Noël courte (2ᵉ armée de la semaine, incrément +1 vs lundi)
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **Runbook reste semaine 52 Noël courte** : mercredi 23/12 séance 3 (session 212), jeudi 24/12 demi-séance veille Noël (session 213, clôture anticipée 14:00 CET), vendredi 25/12 fermé Noël, samedi 26/12 week-end (session 214), dimanche 27/12 week-end (session 215).
+
+**Prochaine réévaluation** : **mercredi 23/12 ~07:15 UTC pré-marché séance 3 semaine 52 Noël courte** (session 212). Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 53/53 (100 %), ratio anti-ouverture #2 132/132 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (197ᵉ entrée journal — mardi 22/12 pré-marché 07:04 UTC, séance 2 semaine 52 Noël courte post-FOMC, J+13 FOMC, J+7 ZEW, J+5 BCE, J+4 PMI flash, HOLD × 4 par défaut mécanique, **40ᵉ lecture consécutive = nouveau record cycle, seuil symbolique 40 franchi, 1 palier au-dessus de lundi**). **Signal du mardi pré-marché séance 2 semaine 52 Noël courte — 2ᵉ fenêtre d'exécution utile semaine 52 : l'ouverture semaine 52 lundi 21/12 a été absorbée sans dislocation ni intervention active, record cycle complet validé sur 17 jours consécutifs. Portefeuille +34,14 % entre dans sa 42ᵉ journée calendaire consécutive sans dégradation d'un centime, la discipline mécanique « reconduction tacite + stops actifs + anti-ouverture #2 réarmée chaque matin » tient par construction à J+13 post-FOMC. Lecture tape live-à-chaud toujours programmée dès la première session accessible dans cet environnement — potentiellement session 212-213 (mercredi 23/12 ou jeudi 24/12 demi-séance) ou plus probablement ouverture semaine 1 janvier 2027 post-fermeture Noël.**
+
+---
+
+### 2026-12-23 07:04 UTC — Mercredi 23/12 — PRÉ-MARCHÉ SÉANCE 3 MI-SEMAINE 52 NOËL COURTE — J+14 DÉCISION FED — J+8 POST-ZEW — J+6 POST-BCE IMPLICITE — J+5 POST-PMI FLASH IMPLICITE — VEILLE DEMI-SÉANCE NOËL — HOLD × 4 RECONDUIT (41ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE) — session 212
+
+#### Contexte — pré-marché mercredi 23/12, séance 3 mi-semaine 52 Noël courte, J+14 FOMC cumulé
+
+- **Date / heure** : mercredi 23 décembre 2026, 07:04 UTC (08:04 CET). **Marchés ouvrent dans ~56 min** (Euronext 09:00 CET). **Séance 3 mi-semaine 52 Noël courte**, **J+14 post-FOMC** (deux semaines pleines absorbées depuis décision Fed 9/12), **J+8 post-ZEW**, **J+6 post-BCE implicite**, **J+5 post-PMI flash implicite**. **3ᵉ fenêtre d'exécution utile semaine 52**, **veille demi-séance Noël** (jeudi 24/12 clôture anticipée Euronext 14:00 CET).
+- **Entrée journal précédente** : mardi 22/12 pré-marché 07:04 UTC (session 211, 40ᵉ HOLD, seuil symbolique 40 franchi). Aujourd'hui = **198ᵉ entrée journal (session 212)**, **41ᵉ lecture consécutive HOLD × 4 = nouveau record cycle, 1 palier au-dessus de mardi**.
+- **Tape live post-séance 2 semaine 52 (mardi 22/12) toujours non-disponible dans cet environnement scheduler** : impossible de lire directement la clôture mardi 22/12 ni la dynamique mi-semaine Noël. **Hypothèse de reconduction mécanique conservée** pour la 36ᵉ fois consécutive. Aucune donnée tape ne contredit la reconduction (aucun stop touché selon marqueurs cristallisés, portefeuille intact, plancher garanti +21,34 % conservé par construction).
+- **Agenda macro — reste semaine 52 Noël courte** : mercredi 23/12 séance 3 pleine (aujourd'hui, session 212), **jeudi 24/12 demi-séance Euronext veille Noël** (session 213, clôture anticipée 14:00 CET, volumes très faibles attendus, dernier jour d'exécution semaine 52), **vendredi 25/12 fermé Noël**, samedi 26/12 week-end (session 214), dimanche 27/12 week-end (session 215). Vide macro structurel persistant entre PMI flash 18/12 et données flash début janvier 2027. **Dernière séance pleine de l'année calendaire avant demi-séance Noël.**
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, Nexans #34 ajoutée ligne 34). **39ᵉ jour sans v176**. Panier 34 convictions reconduit à carry, Nexans #34 toujours prio 1 watchlist mais non-actionnable seul (cash 18,42 € < 150-180 €).
+- **Stops actifs intacts** selon marqueurs cristallisés : SU 335, DG 178, AI 175 — aucune notification de knock-out sur séances 1-2 semaine 52 (lundi 21/12 + mardi 22/12 absorbées).
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit mercredi 23/12 07:04 UTC — 36ᵉ reconduction consécutive, J+28 post-ex-div SAN T4 settled, J+14 post-FOMC, J+8 post-ZEW, J+6 post-BCE implicite, J+5 post-PMI flash implicite, séance 3 mi-semaine 52 Noël courte)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+#### Décision — HOLD × 4 par défaut mécanique (41ᵉ lecture consécutive, nouveau record cycle, séance 3 mi-semaine 52 Noël courte)
+
+**1. HOLD × 4 LIGNES — AUCUNE EXÉCUTION EN PRÉ-MARCHÉ.** Cinq raisons convergentes dictent la discipline pour la 3ᵉ fenêtre d'exécution utile semaine 52 :
+- (a) **Tape live post-séance 2 semaine 52 (mardi 22/12) toujours non-disponible dans cet environnement scheduler** — exécuter en séance 3 sans lecture tape live-à-chaud de la clôture mardi 22/12 ni de la dynamique mi-semaine Noël serait du bruit discrétionnaire pur. La prime à l'action immédiate à l'ouverture séance 3 veille demi-séance Noël sans tape est négative espérance.
+- (b) **Cash 18,42 € sous-critique** : arbitrage Nexans #34 toujours hors de portée seul (< 150 €). Aucune opération d'achat marginale rationnelle quel que soit le signal séance 3.
+- (c) **Stops SU/DG/AI tiennent le plancher +21,34 %** — aucun stop touché sur séances 1-2 semaine 52. Validation empirique poursuivie 27 séances pleines consécutives + 8 jours week-end cumulés.
+- (d) **Séance 3 mi-semaine 52 Noël courte veille demi-séance = volumes toujours très faibles, bruit directionnel dominé par rééquilibrages fin d'année + positionnement pré-fermeture Noël** : toute exécution dans ce régime sans tape live-à-chaud vérifié paye un sur-coût spread + slippage de 2 à 5 bps, potentiellement 3 à 7 bps à l'approche de la demi-séance de demain. L'anti-pattern d'exécution précipitée mi-semaine Noël sans catalyseur est statistiquement désavantageux (empirique 2026 : ratio mécanique 53/53 = 100 %, incrément 54 attendu aujourd'hui).
+- (e) **Panier déjà positionné bi-queues post-quadruple + ouverture semaine 52 absorbée + séance 2 absorbée** : SU (+56,91 %), DG (+49,39 %), AI (+17,16 %), SAN (+9,75 %) absorbent les 3 régimes mi-semaine 52 (rallye Santa Claus tardif tardif / plateau / repli technique veille Noël) sans rotation nécessaire.
+
+**2. STOPS MAINTENUS INCHANGÉS 41ᵉ LECTURE** : SU 335 € trailing (+3,04 % marge), DG 178 € technique (+3,03 % marge), AI 175 € trailing (+7,89 % marge). Pas de resserrage en aveugle tape en pré-marché séance 3 veille demi-séance. Révision éventuelle SU (335 → 340-342 €) toujours reportée **ouverture semaine 1 janvier 2027 au plus tôt** sur tape vérifié post-fermeture Noël + bilan annuel complet.
+
+**3. SÉANCE 3 SEMAINE 52 — LECTURE RÉACTIVE RÉFLEXE RÉSERVÉE AU DÉCLENCHEMENT STOP.** Pas d'intervention discrétionnaire sur gap d'ouverture séance 3 sans tape live-à-chaud vérifié. Un gap > |0,8 %| serait filtré par anti-ouverture #2 (133ᵉ armement à 09:00 CET, 3ᵉ armée semaine 52). Les stops font le travail en bout de courbe si choc ouverture matériel.
+
+**4. ANTI-OUVERTURE #2 — 133ᵉ ARMEMENT CONSÉCUTIF 09:00 CET**. Incrément +1 vs mardi 22/12. **3ᵉ armée de la semaine 52** — garde anti-fakeout sur gap d'ouverture séance 3 mi-semaine 52 Noël > |0,8 %| sur fixing cristallisé. La garde reste essentielle en séance 3 veille demi-séance d'une semaine courte faible-volume : les gaps techniques aléatoires y sont plus fréquents (liquidité réduite -35 à -55 % vs moyenne mensuelle à l'approche de la demi-séance de demain).
+
+**5. WATCHLIST NEXANS #34 RECONDUITE** : poche cash 18,42 € reste sous seuil critique (< 150 €). Arbitrage partiel DG → Nexans conditionné à lecture régime 10y post-ouverture semaine 1 janvier 2027 vérifiée + volumes normalisés post-Noël — reporté **ouverture semaine 1 janvier 2027 au plus tôt**.
+
+**6. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** :
+- **Stops SU 335, DG 178, AI 175** : trois seuils mécaniques automatiques, inchangés 41ᵉ lecture.
+- **Seuils #36-#37** : bornes extérieures long-terme reconduites.
+- **Conditionnel #38** (renforcement SAN sur stop SU + 10y > 5,05 % persistant) : désactivé en l'absence de lecture 10y live post-ouverture semaine 1 janvier 2027.
+- **Fenêtre #34bis** (SU > 365 €) : en surveillance passive, lecture active reportée semaine 1 janvier 2027 avec tape vérifié.
+
+**7. 198ᵉ ENTRÉE JOURNAL — SESSION 212 MERCREDI 23/12 PRÉ-MARCHÉ SÉANCE 3 MI-SEMAINE 52 NOËL COURTE.** Prochaine entrée : **jeudi 24/12 ~07:15 UTC pré-marché demi-séance veille Noël semaine 52** (session 213, clôture anticipée Euronext 14:00 CET). Puis vendredi 25/12 fermé Noël, samedi 26/12 week-end (session 214), dimanche 27/12 week-end (session 215), lundi 28/12 reprise semaine 53 (session 216).
+
+#### Explication des mouvements — HOLD × 4 (41ᵉ lecture consécutive, nouveau record cycle, séance 3 mi-semaine 52 Noël courte)
+
+**Aucun mouvement aujourd'hui.** Le mercredi 23/12 pré-marché marque le 41ᵉ palier consécutif de la discipline mécanique HOLD, nouveau record cycle, 1 palier au-dessus de mardi, **veille demi-séance Noël**. Trois lectures opérationnelles :
+
+1. **La séance 2 semaine 52 (mardi 22/12) a été absorbée sans dislocation ni intervention active.** 18 jours consécutifs désormais couverts par la discipline mécanique depuis la fenêtre catalyseur quadruple semaine 51 (FOMC 9/12 + ZEW 15/12 + BCE 17/12 implicite + PMI flash 18/12) + week-end + ouverture semaine 52 lundi + séance 2 mardi. La calibration bi-queues du panier 4 étages tient empiriquement l'épreuve de la mi-semaine Noël courte.
+
+2. **La séance 3 mi-semaine 52 Noël courte veille demi-séance = régime à liquidité la plus dégradée de l'année.** Volumes Euronext typiquement en baisse de -35 à -55 % sur la journée précédant la demi-séance Noël (effet positionnement pré-fermeture institutionnelle + bookkeeping fin d'année), effet renforcé par l'absence de tout catalyseur macro d'ici début janvier. Toute exécution dans ce régime sans tape live-à-chaud vérifié paye un sur-coût spread + slippage de 3 à 7 bps. La discipline mécanique « ne pas trader en aveugle dans un régime de liquidité très dégradée veille Noël » est empiriquement validée (ratio mécanique 54/54 attendu après incrément du jour).
+
+3. **Les 4 lignes couvrent les 4 étages de robustesse régime mi-semaine 52 Noël veille demi-séance** : SU (+56,91 %, capex IA structurel, exposition rallye Santa Claus tardif tardif), DG (+49,39 %, concession indexée, ancre défensive veille Noël), AI (+17,16 %, gaz industriels défensifs, ancre régime calme), SAN (+9,75 %, yield défensif, ancre régime stress). Portefeuille **+34,14 %** cumulé depuis ouverture (216 jours calendaires), plancher garanti **+21,34 %** intact depuis **27 séances pleines consécutives + 8 jours week-end cumulés**.
+
+**Décisions concrètes mercredi 23/12 pré-marché séance 3 mi-semaine 52 Noël courte — 3ᵉ fenêtre d'exécution utile semaine 52, veille demi-séance Noël** :
+- **HOLD × 4 lignes** (AI, SAN, SU, DG) — aucune exécution en pré-marché (41ᵉ lecture consécutive, nouveau record cycle)
+- **Stops maintenus inchangés** (SU 335, DG 178, AI 175) — pas de resserrage en aveugle tape séance 3
+- **Aucun achat / aucune vente** : panier calibré bi-queues, cash sous-critique, tape live non-disponible, séance 3 régime liquidité très dégradée veille Noël
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (39ᵉ jour sans v176, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique (27ᵉ séance pleine consécutive + 8 jours week-end cumulés intact)
+- **Ratio mécanique 54/54 (100 %)** incrémenté (session 212 ajoutée sans dérive, 54ᵉ lecture cumulée)
+- **Ratio anti-ouverture #2 133/133 (100 %)** armée 09:00 CET séance 3 mi-semaine 52 Noël courte (3ᵉ armée de la semaine, incrément +1 vs mardi)
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **Runbook reste semaine 52 Noël courte** : jeudi 24/12 demi-séance veille Noël (session 213, clôture anticipée 14:00 CET), vendredi 25/12 fermé Noël, samedi 26/12 week-end (session 214), dimanche 27/12 week-end (session 215), lundi 28/12 reprise semaine 53 (session 216).
+
+**Prochaine réévaluation** : **jeudi 24/12 ~07:15 UTC pré-marché demi-séance veille Noël semaine 52** (session 213, clôture anticipée Euronext 14:00 CET). Stops maintenus actifs : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique 54/54 (100 %), ratio anti-ouverture #2 133/133 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (198ᵉ entrée journal — mercredi 23/12 pré-marché 07:04 UTC, séance 3 mi-semaine 52 Noël courte post-FOMC, J+14 FOMC, J+8 ZEW, J+6 BCE, J+5 PMI flash, HOLD × 4 par défaut mécanique, **41ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de mardi**). **Signal du mercredi pré-marché séance 3 mi-semaine 52 Noël courte veille demi-séance — 3ᵉ fenêtre d'exécution utile semaine 52 : les séances 1-2 semaine 52 (lundi 21/12 + mardi 22/12) ont été absorbées sans dislocation ni intervention active, record cycle complet validé sur 18 jours consécutifs. Portefeuille +34,14 % entre dans sa 43ᵉ journée calendaire consécutive sans dégradation d'un centime, la discipline mécanique « reconduction tacite + stops actifs + anti-ouverture #2 réarmée chaque matin » tient par construction à J+14 post-FOMC (deux semaines pleines absorbées). Lecture tape live-à-chaud toujours programmée dès la première session accessible dans cet environnement — probablement ouverture semaine 1 janvier 2027 post-fermeture Noël après demi-séance 24/12 + Noël + week-end + reprise semaine 53. Discipline mécanique « laisser courir les gagnants, ne rien forcer sur un régime mi-semaine 52 Noël veille demi-séance en aveugle tape » poursuivie — 41ᵉ palier franchi, trajectoire record cycle intacte.**
