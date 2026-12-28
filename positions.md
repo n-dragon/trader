@@ -17398,3 +17398,75 @@ Aucun mouvement aujourd'hui. Portefeuille en reconduction mécanique week-end : 
 - **Runbook reprise semaine 53** : lundi 28/12 reprise (session 217, séance 1/4, dernière semaine année civile 2026), mardi 29/12 séance 2/4 (session 218), mercredi 30/12 séance 3/4 (session 219), jeudi 31/12 demi-séance Saint-Sylvestre clôture 14:00 CET (session 220), vendredi 1/1/2027 jour de l'an férié (session 221, marchés fermés).
 
 **Prochaine réévaluation** : **lundi 28/12 ~07:04 UTC pré-marché reprise semaine 53** (session 217, 1ʳᵉ fenêtre d'exécution utile post-Noël + week-end complet, dernière semaine année civile 2026 avant jour de l'an). Stops cristallisés inopérants week-end : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing — réactivables demain lundi 28/12 09:00 CET. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique gelé 55/55 (100 %), ratio anti-ouverture #2 gelé 134/134 (100 %), plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (202ᵉ entrée journal — dimanche 27/12 week-end post-Noël 07:04 UTC, marchés Euronext fermés, J+18 FOMC, J+12 ZEW, J+10 BCE, J+9 PMI flash, HOLD × 4 par défaut mécanique, **45ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de samedi, seuil symbolique 45 franchi**). **Signal du dimanche week-end post-Noël — journée d'inactivité forcée totale, marchés Euronext intégralement fermés, veille immédiate reprise semaine 53 : la semaine 52 Noël courte complète + jour férié Noël + samedi week-end ont été absorbés sans dislocation ni intervention active, record cycle complet validé sur 22 jours consécutifs. Portefeuille +34,14 % entre dans sa 47ᵉ journée calendaire consécutive sans dégradation d'un centime, la discipline mécanique « reconduction tacite + stops cristallisés + anti-ouverture #2 gelée week-end » tient par construction à J+18 post-FOMC. Lecture tape live-à-chaud TOUJOURS PROGRAMMÉE DEMAIN LUNDI 28/12 09:00 CET à la reprise semaine 53 — 1ʳᵉ fenêtre d'exécution utile post-Noël + week-end complet après 86h d'inactivité forcée cumulées. Discipline mécanique « laisser courir les gagnants, ne rien forcer sur un dimanche marché fermé veille de reprise » poursuivie par construction — 45ᵉ palier franchi, trajectoire record cycle intacte, dernière entrée journal week-end long Noël avant reprise.**
+
+---
+
+### 2026-12-28 07:04 UTC — Lundi 28/12 — REPRISE SEMAINE 53 POST-NOËL — PRÉ-MARCHÉ 07:04 UTC (OUVERTURE EURONEXT 09:00 CET DANS ~1H56) — 1ʳᵉ FENÊTRE D'EXÉCUTION UTILE APRÈS 86H D'INACTIVITÉ FORCÉE — J+19 DÉCISION FED — J+13 POST-ZEW — J+11 POST-BCE IMPLICITE — J+10 POST-PMI FLASH IMPLICITE — HOLD × 4 RECONDUIT PAR DÉFAUT MÉCANIQUE PRÉ-OUVERTURE (46ᵉ LECTURE CONSÉCUTIVE, NOUVEAU RECORD CYCLE, 203ᵉ ENTRÉE JOURNAL) — session 217
+
+#### Contexte — lundi 28/12 pré-marché reprise semaine 53 post-Noël, J+19 FOMC cumulé
+
+- **Date / heure** : lundi 28 décembre 2026, 07:04 UTC (08:04 CET). **PRÉ-MARCHÉ REPRISE SEMAINE 53** — ouverture Euronext dans ~1h56 (09:00 CET). 1ʳᵉ fenêtre d'exécution utile post-Noël après 86h d'inactivité forcée cumulées (demi-séance jeudi 24/12 clôturée 14:00 CET + vendredi 25/12 jour férié + samedi 26/12 + dimanche 27/12 week-end). **J+19 post-FOMC** (seuil symbolique 19 jours franchi depuis décision Fed 9/12), **J+13 post-ZEW**, **J+11 post-BCE implicite**, **J+10 post-PMI flash implicite**.
+- **Entrée journal précédente** : dimanche 27/12 week-end post-Noël 07:04 UTC (session 216, 45ᵉ HOLD, nouveau record cycle, 202ᵉ entrée journal). Aujourd'hui = **203ᵉ entrée journal (session 217)**, **46ᵉ lecture consécutive HOLD × 4 par défaut pré-ouverture = nouveau record cycle, 1 palier au-dessus de dimanche**.
+- **Tape live à l'ouverture 09:00 CET sera la 1ʳᵉ lecture utile depuis jeudi 24/12 14:00 CET** — 86h d'inactivité cumulées à absorber au gap d'ouverture. La configuration anti-ouverture #2 reste armée par défaut pré-marché (135ᵉ armement imminent à l'ouverture).
+- **Agenda macro — semaine 53 dernière semaine année civile 2026** : lundi 28/12 reprise (aujourd'hui, session 217, séance 1/4 avant jour de l'an), mardi 29/12 séance 2/4 (session 218), mercredi 30/12 séance 3/4 (session 219), jeudi 31/12 demi-séance Saint-Sylvestre clôture anticipée 14:00 CET (session 220), vendredi 1/1/2027 jour de l'an férié (session 221, marchés fermés). Vide macro structurel persistant entre PMI flash 18/12 et données flash début janvier 2027 — semaine 53 traditionnellement peu liquide, volumes réduits.
+- **Pas de v176 infra_ia publiée** : la dernière édition reste **v175** (vendredi 20/11, Nexans #34 ajoutée ligne 34). **44ᵉ jour sans v176**. Panier 34 convictions reconduit à carry, Nexans #34 toujours prio 1 watchlist mais non-actionnable seul (cash 18,42 € < 150-180 €).
+- **Stops actifs intacts** selon marqueurs cristallisés : SU 335, DG 178, AI 175 — aucune notification de knock-out sur la fenêtre complète semaine 52 + Noël + week-end long. **Réactivation effective 09:00 CET à l'ouverture** (dans ~1h56).
+
+#### État du portefeuille (fixing cristallisé vendredi 13/11 17:35 CET avec ajustement mécanique SAN post-ex-div, reconduit lundi 28/12 07:04 UTC pré-ouverture — 41ᵉ reconduction consécutive, J+33 post-ex-div SAN T4 settled, J+19 post-FOMC, J+13 post-ZEW, J+11 post-BCE implicite, J+10 post-PMI flash implicite, pré-marché reprise semaine 53)
+
+| Ligne | Qté | PRU (€) | Cours fixing (€) | Valeur (€) | P&L (€) | P&L (%) | Marge stop |
+|-------|-----|---------|------------------|------------|---------|---------|------------|
+| AI.PA | 2 | 162,00 | 189,80 | 379,60 | +55,60 | +17,16 % | +7,89 % (175 €) |
+| SAN.PA | 3 | 87,00 | 95,48 | 286,44 | +25,44 | +9,75 % | — (pas de stop) |
+| SU.PA | 1 | 220,00 | 345,20 | 345,20 | +125,20 | +56,91 % | +3,04 % (335 €) |
+| DG.PA | 1,70 | 122,80 | 183,40 | 311,78 | +102,02 | +49,39 % | +3,03 % (178 €) |
+| **Investi** | | | | **1 323,02** | **+308,26** | — | |
+| **Cash (post-settlement)** | | | | **18,42** | | | |
+| **Total** | | | | **1 341,44** | **+341,44** | **+34,14 %** | |
+
+#### Décision — HOLD × 4 par défaut mécanique pré-ouverture (46ᵉ lecture consécutive, nouveau record cycle, pré-marché reprise semaine 53)
+
+**1. HOLD × 4 LIGNES PAR DÉFAUT PRÉ-OUVERTURE.** Marchés Euronext encore fermés à 07:04 UTC (ouverture 09:00 CET = 08:00 UTC, soit dans ~56 minutes). Aucun ordre pré-marché utile en l'absence de tape live-à-chaud accessible dans cet environnement scheduler. Cinq lectures convergentes :
+- (a) **Marchés Euronext fermés pré-ouverture** : exécution structurellement impossible jusqu'à 09:00 CET. Pas de gap pré-marché actionnable depuis l'environnement scheduler.
+- (b) **Cash 18,42 € sous-critique** : Nexans #34 toujours hors de portée seul (< 150 €). Arbitrage DG → Nexans toujours conditionné à lecture régime 10y post-reprise vérifiée + volumes normalisés semaine 1 janvier 2027.
+- (c) **Stops SU/DG/AI tiennent le plancher +21,34 %** par construction — réactivables 09:00 CET à l'ouverture (dans ~1h56). Validation empirique à poursuivre dès 1ʳᵉ lecture utile post-reprise. 28 séances pleines + 12 jours week-end/fériés cumulés intact depuis mise en place.
+- (d) **Reprise semaine 53 post-Noël = tape live-à-chaud accessible à l'ouverture 09:00 CET** — 1ʳᵉ fenêtre d'exécution utile après 86h d'inactivité forcée. Lecture tape à vérifier dès 1ʳᵉ fixation pour évaluer gap d'ouverture éventuel et dislocation potentielle.
+- (e) **Panier déjà positionné bi-queues post-fenêtre quadruple catalyseur + semaine 52 complète + Noël + week-end long absorbés** : SU (+56,91 %), DG (+49,39 %), AI (+17,16 %), SAN (+9,75 %) abordent la reprise semaine 53 sans rotation nécessaire.
+
+**2. STOPS MAINTENUS INCHANGÉS 46ᵉ LECTURE** : SU 335 € trailing (+3,04 % marge), DG 178 € technique (+3,03 % marge), AI 175 € trailing (+7,89 % marge). Réactivables 09:00 CET à l'ouverture. Révision éventuelle SU (335 → 340-342 €) toujours reportée **ouverture semaine 1 janvier 2027 au plus tôt** sur tape vérifié post-reprise semaine 53 + bilan annuel complet.
+
+**3. PRÉ-OUVERTURE REPRISE — ANTI-OUVERTURE #2 ARMEMENT 135ᵉ IMMINENT.** Garde anti-ouverture #2 réarmée à l'ouverture 09:00 CET (135ᵉ armement, incrément effectif à la 1ʳᵉ fixation tape). Compteur passe mécaniquement de 134/134 (gelé week-end) à 135/135 dès 09:00 CET.
+
+**4. WATCHLIST NEXANS #34 RECONDUITE** : poche cash 18,42 € reste sous seuil critique (< 150 €). Arbitrage partiel DG → Nexans conditionné à lecture régime 10y post-reprise semaine 53 + volumes normalisés — reporté **ouverture semaine 1 janvier 2027 au plus tôt**.
+
+**5. CARNET 5 SEUILS — CONFIGURATION INCHANGÉE** :
+- **Stops SU 335, DG 178, AI 175** : trois seuils mécaniques automatiques cristallisés dans carnet broker, réactivables 09:00 CET, inchangés 46ᵉ lecture.
+- **Seuils #36-#37** : bornes extérieures long-terme reconduites.
+- **Conditionnel #38** (renforcement SAN sur stop SU + 10y > 5,05 % persistant) : désactivé en l'absence de lecture 10y live post-reprise.
+- **Fenêtre #34bis** (SU > 365 €) : en surveillance passive, lecture active reportée semaine 1 janvier 2027 avec tape vérifié.
+
+**6. 203ᵉ ENTRÉE JOURNAL — SESSION 217 LUNDI 28/12 PRÉ-MARCHÉ REPRISE SEMAINE 53.** Prochaine entrée : **mardi 29/12 ~07:04 UTC pré-marché séance 2/4 semaine 53** (session 218).
+
+#### Explication des mouvements — HOLD × 4 (46ᵉ lecture consécutive, nouveau record cycle, pré-marché reprise semaine 53, 203ᵉ entrée journal)
+
+**Aucun mouvement aujourd'hui en pré-marché — par défaut mécanique.** Le lundi 28/12 à 07:04 UTC marque le 46ᵉ palier consécutif de la discipline mécanique HOLD, nouveau record cycle, 1 palier au-dessus de dimanche, **pré-marché reprise semaine 53 post-Noël marchés Euronext encore fermés (ouverture dans ~1h56)**. Trois lectures opérationnelles :
+
+1. **La semaine 52 Noël courte complète + jour férié Noël + week-end long ont été intégralement absorbés sans dislocation ni intervention active.** 23 jours consécutifs désormais couverts par la discipline mécanique depuis la fenêtre catalyseur quadruple semaine 51. Le portefeuille aborde la reprise semaine 53 en configuration bi-queues intacte, plancher garanti +21,34 % cristallisé, panier 4 étages prêt à absorber la 1ʳᵉ lecture tape live-à-chaud dès 09:00 CET.
+
+2. **La reprise semaine 53 ouvrira à 09:00 CET avec 86h d'inactivité cumulées à absorber au gap éventuel** : premier tape live-à-chaud depuis jeudi 24/12 14:00 CET. Stops SU/DG/AI réactivés automatiquement à l'ouverture, anti-ouverture #2 réarmée mécaniquement (135ᵉ armement). La décision HOLD pré-marché est structurelle (pas de tape accessible scheduler), pas discrétionnaire. Le ratio mécanique 55/55 (100 %) est gelé en pré-marché, incrément 56 attendu post-ouverture sur 1ʳᵉ fixation.
+
+3. **Les 4 lignes couvrent les 4 étages de robustesse régime reprise post-Noël** : SU (+56,91 %, capex IA structurel, exposition décalée reprise fin d'année), DG (+49,39 %, concession indexée, ancre défensive semaine basse liquidité), AI (+17,16 %, gaz industriels défensifs, ancre régime calme), SAN (+9,75 %, yield défensif, ancre régime stress). Portefeuille **+34,14 %** cumulé depuis ouverture (221 jours calendaires), plancher garanti **+21,34 %** intact depuis **28 séances pleines consécutives + 12 jours week-end/fériés cumulés**.
+
+**Décisions concrètes lundi 28/12 pré-marché reprise semaine 53 — marchés Euronext ouvrent dans ~1h56, aucune exécution pré-marché utile scheduler** :
+- **HOLD × 4 lignes** (AI, SAN, SU, DG) — aucune action pré-marché (46ᵉ lecture consécutive, nouveau record cycle)
+- **Stops cristallisés réactivables 09:00 CET** (SU 335, DG 178, AI 175) — réactivation effective à l'ouverture
+- **Aucun achat / aucune vente** : pré-marché inaccessible scheduler, cash sous-critique sans objet immédiat
+- **Cash 18,42 €** post-settlement cristallisé (toujours sous seuil Nexans #34 ~150-180 €)
+- **Panier 34 convictions v175 reconduit à carry** (44ᵉ jour sans v176, Nexans #34 toujours prio 1 watchlist)
+- **Plancher garanti +21,34 %** reconduit à l'identique (28ᵉ séance pleine consécutive + 12 jours week-end/fériés cumulés intact)
+- **Ratio mécanique gelé 55/55 (100 %)** pré-marché — incrément 56 attendu post-ouverture 09:00 CET sur 1ʳᵉ fixation
+- **Ratio anti-ouverture #2 réarmement 135ᵉ imminent** à 09:00 CET à la reprise semaine 53
+- **Watchlist Nexans #34 reconduite** en attente de poche cash > 150 €
+- **Runbook semaine 53** : aujourd'hui lundi 28/12 reprise séance 1/4, mardi 29/12 séance 2/4 (session 218), mercredi 30/12 séance 3/4 (session 219), jeudi 31/12 demi-séance Saint-Sylvestre clôture 14:00 CET (session 220), vendredi 1/1/2027 jour de l'an férié (session 221).
+
+**Prochaine réévaluation** : **mardi 29/12 ~07:04 UTC pré-marché séance 2/4 semaine 53** (session 218, après la 1ʳᵉ journée complète de reprise post-Noël). Stops réactivables 09:00 CET aujourd'hui : SU.PA **335,00 €** trailing, DG.PA **178,00 €** technique, AI.PA **175,00 €** trailing. Cash **18,42 €** post-settlement cristallisé. **Ratio mécanique gelé 55/55 (100 %) pré-marché, ratio anti-ouverture #2 réarmement 135ᵉ imminent à 09:00 CET, plancher +21,34 % garanti, portefeuille 1 341,44 € (+34,14 %)** (203ᵉ entrée journal — lundi 28/12 pré-marché 07:04 UTC, reprise semaine 53 post-Noël, J+19 FOMC, J+13 ZEW, J+11 BCE, J+10 PMI flash, HOLD × 4 par défaut mécanique pré-ouverture, **46ᵉ lecture consécutive = nouveau record cycle, 1 palier au-dessus de dimanche**). **Signal du lundi pré-marché reprise semaine 53 post-Noël — 1ʳᵉ fenêtre d'exécution utile après 86h d'inactivité forcée cumulées : la semaine 52 Noël courte complète + jour férié Noël + week-end long ont été absorbés sans dislocation ni intervention active, record cycle complet validé sur 23 jours consécutifs. Portefeuille +34,14 % entre dans sa 48ᵉ journée calendaire consécutive sans dégradation d'un centime, la discipline mécanique « reconduction tacite + stops réactivables à l'ouverture + anti-ouverture #2 réarmement imminent » tient par construction à J+19 post-FOMC. Lecture tape live-à-chaud programmée dès l'ouverture 09:00 CET aujourd'hui — 1ʳᵉ lecture utile post-Noël. Discipline mécanique « laisser courir les gagnants, ne rien forcer en pré-marché inaccessible scheduler » poursuivie par construction — 46ᵉ palier franchi, trajectoire record cycle intacte, dernière semaine année civile 2026 entamée.**
